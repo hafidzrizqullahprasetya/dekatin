@@ -137,7 +137,7 @@ img{display:block;max-width:100%}
 dialog.sheet{margin:auto auto 0;width:100%;max-width:440px;border:0;border-radius:20px 20px 0 0;padding:0;background:var(--ground);color:var(--ink);max-height:86dvh}
 dialog.sheet::backdrop{background:rgba(20,20,20,.45)}
 dialog.sheet[open]{animation:up .22s var(--ease)}
-@keyframes up{from{transform:translateY(24px);opacity:.6}to{transform:none;opacity:1}}
+@keyframes up{from{transform:translateY(24px)}to{transform:none}}
 .sheet-in{padding:8px 16px 24px}
 .grab{width:40px;height:4px;border-radius:2px;background:var(--line);margin:4px auto 12px}
 .sheet h2{font-size:20px;letter-spacing:-.02em}
@@ -237,6 +237,35 @@ textarea:focus,input:focus,select:focus{outline:2px solid var(--ink);outline-off
 .link-box{display:flex;gap:8px;align-items:center;background:var(--sunk);border-radius:var(--r-s);padding:6px 6px 6px 14px;font-size:14px}
 .link-box code{flex:1;font-family:var(--font);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .link-box .btn{min-height:40px;font-size:14px;padding:0 14px}
+.auth-box{margin-top:16px;padding:14px;border-radius:var(--r);background:var(--sunk);border:1px solid var(--line)}
+.auth-box .lbl{font-weight:700;font-size:14px;display:block;margin-bottom:8px}
+.auth-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.auth-btns .btn{min-height:44px;font-size:14px;padding:0 12px}
+.auth-state{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px}
+.auth-state b{color:var(--ok);display:block}
+.auth-state small{color:var(--ink-2);font-size:13px}
+.mine-list{list-style:none;margin-top:12px;display:grid;gap:8px}
+.mine-item{display:grid;gap:10px;padding:12px;border-radius:var(--r-s);background:var(--sunk)}
+.mine-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.mine-top b{display:block;font-size:15px}
+.mine-top span{font-size:13px;color:var(--ink-2)}
+.mine-actions{display:flex;flex-wrap:wrap;gap:6px}
+.mine-actions .btn{min-height:34px;padding:0 11px;font-size:12px;background:#fff;border:1px solid var(--line)}
+.mine-actions .btn.promo{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mine-actions .btn.danger{color:var(--hue)}
+.tile .feat{position:absolute;z-index:1;top:10px;right:10px;background:var(--ink);color:#fff;font-weight:700;font-size:11px;line-height:1;padding:6px 8px;border-radius:999px}
+.item.soldout{opacity:.55}
+.item.soldout .km{background:var(--ink);color:#fff}
+.report-link{margin-top:18px;font-size:13px;color:var(--ink-2);text-decoration:underline;text-underline-offset:2px;min-height:36px}
+.promo-opts{display:grid;gap:8px;margin-top:14px}
+.promo-opt{display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:var(--r-s);background:var(--sunk);border:2px solid transparent;text-align:left}
+.promo-opt[aria-pressed="true"]{border-color:var(--ink);background:#fff}
+.promo-opt b{display:block;font-size:15px}
+.promo-opt span{font-size:13px;color:var(--ink-2)}
+.promo-opt strong{font-size:16px;color:var(--hue)}
+.otp-row{display:flex;gap:8px;margin-top:10px}
+.otp-row input{flex:1}
+.otp-row .btn{min-height:48px;padding:0 16px;font-size:14px}
 
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 16px;border-radius:12px;font-size:14px;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.2);max-width:calc(100% - 32px)}
 
@@ -350,6 +379,7 @@ textarea:focus,input:focus,select:focus{outline:2px solid var(--ink);outline-off
         <div class="lbl">Pesan yang akan terkirim <small>bisa diubah di WhatsApp</small></div>
         <div class="bubble" id="wa-preview"></div>
       </div>
+      <button type="button" class="report-link" id="btn-report">Laporkan produk ini</button>
     </div>
     <div class="dock">
       <a class="btn btn-ink btn-block" id="wa-go" href="#" target="_blank" rel="noopener">
@@ -369,7 +399,22 @@ textarea:focus,input:focus,select:focus{outline:2px solid var(--ink);outline-off
     </div>
     <form class="f-body" id="sell-form" novalidate>
       <h1 id="s-title">Pasang jualanmu</h1>
-      <p class="lead">Satu produk, kurang dari dua menit. Tidak perlu bikin akun.</p>
+      <p class="lead">Satu produk, kurang dari dua menit. Masuk 1 klik tanpa password.</p>
+
+      <div class="auth-box" id="sell-auth">
+        <div id="sell-auth-guest">
+          <span class="lbl">Masuk penjual (tanpa password)</span>
+          <div class="auth-btns">
+            <button type="button" class="btn btn-ink" id="s-login-wa">OTP WhatsApp</button>
+            <button type="button" class="btn btn-soft" id="s-login-google" style="background:#fff;border:1px solid var(--line)">Google 1 klik</button>
+          </div>
+          <p class="hint">Masuk pakai OTP WA otomatis mengisi &amp; memverifikasi nomor pesananmu.</p>
+        </div>
+        <div class="auth-state" id="sell-auth-user" hidden>
+          <div><b id="sell-auth-badge">Terhubung</b><small id="sell-auth-sub"></small></div>
+          <button type="button" class="btn btn-soft" id="s-logout" style="min-height:36px;padding:0 12px;font-size:13px;background:#fff">Ganti</button>
+        </div>
+      </div>
 
       <label class="photo" id="photo">
         <input type="file" accept="image/*" id="s-photo" aria-describedby="photo-hint">
@@ -396,6 +441,11 @@ textarea:focus,input:focus,select:focus{outline:2px solid var(--ink);outline-off
       <div class="field">
         <label for="s-desc">Deskripsi singkat</label>
         <textarea id="s-desc" placeholder="Isi per porsi, tahan berapa lama, pesan H-1 atau bisa hari ini"></textarea>
+      </div>
+      <div class="field">
+        <label for="s-vars">Varian produk <small style="font-weight:500;color:var(--ink-2)">(opsional)</small></label>
+        <input type="text" id="s-vars" placeholder="Contoh: Original, Pedas manis">
+        <p class="hint">Pisahkan dengan tanda koma jika ada pilihan rasa atau ukuran.</p>
       </div>
       <div class="field">
         <label for="s-wa">Nomor WhatsApp</label>
@@ -448,9 +498,9 @@ textarea:focus,input:focus,select:focus{outline:2px solid var(--ink);outline-off
         <button class="btn btn-soft btn-block" type="button" id="ok-view">Lihat di etalase</button>
       </div>
       <div>
-        <span class="lbl" style="font-weight:700;font-size:15px;display:block;margin-bottom:8px">Link untuk ubah atau hapus produk</span>
-        <div class="link-box"><code id="ok-link">dekat.in/u/7kq2-ratna</code><button class="btn btn-soft" type="button" id="ok-copy">Salin</button></div>
-        <p class="hint">Simpan link ini. Siapa pun yang punya link ini bisa mengubah produkmu.</p>
+        <span class="lbl" style="font-weight:700;font-size:15px;display:block;margin-bottom:8px">Kelola di Produkku</span>
+        <div class="link-box"><code id="ok-link">Tersimpan di akun WhatsApp-mu</code><button class="btn btn-soft" type="button" id="ok-manage">Buka</button></div>
+        <p class="hint">Ubah harga, tandai habis, atau hapus kapan saja dari tab Produkku di HP mana pun.</p>
       </div>
     </div>
   </section>
@@ -470,19 +520,112 @@ textarea:focus,input:focus,select:focus{outline:2px solid var(--ink);outline-off
     </button>
   </nav>
 
-  <!-- Produkku: no account, the seller opens the private link saved when publishing -->
+  <!-- Produkku: 1-click seller login (WhatsApp OTP or Google) -->
   <dialog class="sheet" id="mine" aria-labelledby="mine-title">
     <div class="sheet-in">
       <div class="grab" aria-hidden="true"></div>
       <h2 id="mine-title">Produkku</h2>
-      <p class="sub">Dekat.in tidak pakai akun. Untuk ubah harga, tandai habis, atau hapus produk, buka link yang kamu dapat saat menayangkan.</p>
-      <div class="field">
-        <label for="mine-link">Link produkmu</label>
-        <input type="text" id="mine-link" placeholder="dekat.in/u/7kq2-ratna" autocomplete="off">
+      <div id="mine-guest">
+        <p class="sub">Masuk 1 klik untuk kelola produkmu—ubah harga, tandai habis, atau hapus tanpa perlu ingat password.</p>
+        <div class="stack" style="margin-top:16px">
+          <button class="btn btn-ink btn-block" type="button" id="mine-wa">Masuk via OTP WhatsApp</button>
+          <button class="btn btn-soft btn-block" type="button" id="mine-google">Lanjutkan dengan Google</button>
+          <button class="btn btn-soft btn-block" type="button" id="mine-close">Nanti saja</button>
+        </div>
+      </div>
+      <div id="mine-user" hidden>
+        <p class="sub" id="mine-user-sub"></p>
+        <ul class="mine-list" id="mine-list"></ul>
+        <div class="stack" style="margin-top:16px">
+          <button class="btn btn-ink btn-block" type="button" id="mine-add">Tambah jualan baru</button>
+          <button class="btn btn-soft btn-block" type="button" id="mine-logout">Keluar akun</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Quick 1-click WhatsApp OTP dialog -->
+  <dialog class="sheet" id="otp-sheet" aria-labelledby="otp-title">
+    <div class="sheet-in">
+      <div class="grab" aria-hidden="true"></div>
+      <h2 id="otp-title">Masuk via WhatsApp</h2>
+      <p class="sub">Masukkan nomor WhatsApp aktif. Kode OTP 4 digit dikirim 1 kali—tanpa password.</p>
+      <div class="field" style="margin-top:14px">
+        <label for="otp-phone">Nomor WhatsApp</label>
+        <div class="otp-row">
+          <input type="tel" id="otp-phone" inputmode="tel" placeholder="0813 9277 5014" value="0813 9277 5014">
+          <button type="button" class="btn btn-soft" id="otp-send">Kirim OTP</button>
+        </div>
+      </div>
+      <div class="field" id="otp-code-wrap" style="margin-top:14px" hidden>
+        <label for="otp-code">Kode OTP (demo: 1234)</label>
+        <div class="otp-row">
+          <input type="text" id="otp-code" inputmode="numeric" maxlength="4" placeholder="1234" value="1234">
+          <button type="button" class="btn btn-ink" id="otp-verify">Masuk</button>
+        </div>
+      </div>
+      <button class="btn btn-soft btn-block" type="button" id="otp-cancel" style="margin-top:14px">Batal</button>
+    </div>
+  </dialog>
+
+  <!-- Edit product dialog -->
+  <dialog class="sheet" id="edit-sheet" aria-labelledby="edit-title">
+    <div class="sheet-in">
+      <div class="grab" aria-hidden="true"></div>
+      <h2 id="edit-title">Ubah produk</h2>
+      <div class="field" style="margin-top:14px">
+        <label for="edit-name">Nama produk</label>
+        <input type="text" id="edit-name">
+      </div>
+      <div class="field" style="margin-top:14px">
+        <label for="edit-price">Harga (Rp)</label>
+        <input type="text" inputmode="numeric" id="edit-price">
       </div>
       <div class="stack" style="margin-top:16px">
-        <button class="btn btn-ink btn-block" type="button" id="mine-open">Buka produk</button>
-        <button class="btn btn-soft btn-block" type="button" id="mine-close">Nanti saja</button>
+        <button class="btn btn-ink btn-block" type="button" id="edit-save">Simpan perubahan</button>
+        <button class="btn btn-soft btn-block" type="button" id="edit-cancel">Batal</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Featured listing promo dialog -->
+  <dialog class="sheet" id="promo-sheet" aria-labelledby="promo-title">
+    <div class="sheet-in">
+      <div class="grab" aria-hidden="true"></div>
+      <h2 id="promo-title">Promosikan di baris teratas</h2>
+      <p class="sub" id="promo-sub">Produk tampil di baris paling atas etalase radius 3–5 KM. Tanpa potongan komisi transaksi.</p>
+      <div class="promo-opts" role="group" aria-label="Pilih paket promosi">
+        <button type="button" class="promo-opt" data-pkg="1m" aria-pressed="true">
+          <div><b>Paket 1 Minggu</b><span>Cocok untuk uji coba atau akhir pekan</span></div>
+          <strong>Rp10.000</strong>
+        </button>
+        <button type="button" class="promo-opt" data-pkg="4m" aria-pressed="false">
+          <div><b>Paket 4 Minggu</b><span>Hemat Rp5.000 · paling diminati</span></div>
+          <strong>Rp35.000</strong>
+        </button>
+      </div>
+      <p class="hint" style="margin-top:12px">Pembayaran prabayar via QRIS/transfer, lalu kirim bukti ke WhatsApp admin untuk aktivasi.</p>
+      <div class="stack" style="margin-top:14px">
+        <button class="btn btn-ink btn-block" type="button" id="promo-activate">Kirim konfirmasi WA &amp; aktifkan</button>
+        <button class="btn btn-soft btn-block" type="button" id="promo-cancel">Nanti saja</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Report listing dialog -->
+  <dialog class="sheet" id="report-sheet" aria-labelledby="report-title">
+    <div class="sheet-in">
+      <div class="grab" aria-hidden="true"></div>
+      <h2 id="report-title">Laporkan produk</h2>
+      <p class="sub">Bantu jaga etalase tetap aman dan akurat untuk warga sekitar.</p>
+      <div class="chips" id="report-reasons">
+        <button type="button" class="chip" aria-pressed="true" data-reason="Nomor WA tidak aktif">Nomor WA tidak aktif</button>
+        <button type="button" class="chip" aria-pressed="false" data-reason="Harga / info tidak sesuai">Info tidak sesuai</button>
+        <button type="button" class="chip" aria-pressed="false" data-reason="Spam / produk terlarang">Spam / terlarang</button>
+      </div>
+      <div class="stack" style="margin-top:16px">
+        <button class="btn btn-ink btn-block" type="button" id="report-send">Kirim laporan</button>
+        <button class="btn btn-soft btn-block" type="button" id="report-cancel">Batal</button>
       </div>
     </div>
   </dialog>
@@ -520,7 +663,7 @@ const AREAS = {
   'Ngaglik': { 'Minomartani':[-7.7330,110.4080], 'Sinduharjo':[-7.7200,110.4000], 'Sardonoharjo':[-7.7100,110.4150] }
 };
 const P = [
-  { id:'brownies', img:'assets/brownies.jpg', name:'Brownies panggang sekat', dish:'Brownies sekat', price:45000, unit:'1 loyang 20×20', shop:'Brownies Mbak Sarah', area:'Caturtunggal, Depok', at:[-7.7740,110.3880], tone:'--t-teh', pick:true, deliv:false, wa:'6281328110421', vars:['Original','Keju','Ovomaltine'], desc:'Dipanggang pagi tiap hari. Dipotong 16 sekat, tahan 3 hari di suhu ruang. Pesan sebelum jam 10 untuk ambil sore.' },
+  { id:'brownies', featured:true, img:'assets/brownies.jpg', name:'Brownies panggang sekat', dish:'Brownies sekat', price:45000, unit:'1 loyang 20×20', shop:'Brownies Mbak Sarah', area:'Caturtunggal, Depok', at:[-7.7740,110.3880], tone:'--t-teh', pick:true, deliv:false, wa:'6281328110421', vars:['Original','Keju','Ovomaltine'], desc:'Dipanggang pagi tiap hari. Dipotong 16 sekat, tahan 3 hari di suhu ruang. Pesan sebelum jam 10 untuk ambil sore.' },
   { id:'buket', img:'assets/buket.jpg', name:'Buket bunga wisuda', dish:'Buket wisuda', price:85000, unit:'ukuran sedang', shop:'Buket Fajar', area:'Caturtunggal, Depok', at:[-7.7810,110.3990], tone:'--t-cabai', pick:true, deliv:true, wa:'6285729004417', vars:['Bunga segar','Bunga kering','Snack'], desc:'Bisa jadi dalam 3 jam. Warna bunga dan pita bisa request lewat chat. Antar sekitar UGM dan UNY.' },
   { id:'tiramisu', img:'assets/tiramisu.jpg', name:'Dessert box tiramisu', dish:'Tiramisu box', price:35000, unit:'box 500 ml', shop:'Brownies Mbak Sarah', area:'Caturtunggal, Depok', at:[-7.7740,110.3880], tone:'--t-santan', light:true, pick:true, deliv:false, wa:'6281328110421', vars:[], desc:'Mascarpone asli, tanpa alkohol. Simpan di kulkas, paling enak dimakan hari yang sama.' },
   { id:'nasibox', img:'assets/ayam-bakar.jpg', name:'Nasi box ayam bakar', dish:'Nasi ayam bakar', price:25000, unit:'per box', shop:'Katering Bu Ningsih', area:'Sinduadi, Mlati', at:[-7.7600,110.3760], tone:'--t-gula', pick:true, deliv:true, wa:'6281227306658', vars:['Pedas','Tidak pedas'], desc:'Nasi, ayam bakar, lalapan, sambal, kerupuk. Minimal 10 box untuk diantar, pesan H-1.' },
@@ -532,7 +675,10 @@ const P = [
 ];
 
 const CREDITS = [{"t": "Chocolate brownies", "c": "en:User:Gdr", "l": "CC BY-SA 3.0", "p": "https://commons.wikimedia.org/w/index.php?curid=131338"}, {"t": "Tiramisu - Raffaele Diomede", "c": "Raffaele Diomede from Pordenone, ITALIA", "l": "CC BY 2.0", "p": "https://commons.wikimedia.org/w/index.php?curid=11769909"}, {"t": "Birthday flower bouquet - 2021-08-26 - Sarah Stierch", "c": "Missvain", "l": "CC BY 4.0", "p": "https://commons.wikimedia.org/w/index.php?curid=109333610"}, {"t": "Ayam bakar khas Taliwang 2", "c": "Midori", "l": "CC BY 3.0", "p": "https://commons.wikimedia.org/w/index.php?curid=10491299"}, {"t": "Sayur lodeh", "c": "Midori", "l": "CC BY 3.0", "p": "https://commons.wikimedia.org/w/index.php?curid=13301112"}, {"t": "Chopped Vegetables", "c": "Shruti Sona", "l": "CC0", "p": "https://wordpress.org/photos/photo/287638f844/"}, {"t": "Jamu", "c": "dpinpin", "l": "CC BY 2.0", "p": "https://commons.wikimedia.org/w/index.php?curid=10217646"}, {"t": "Keripik tempe Lombok", "c": "Midori", "l": "CC BY 3.0", "p": "https://commons.wikimedia.org/w/index.php?curid=13320352"}, {"t": "Pecel Solo", "c": "Gunawan Kartapranata", "l": "CC BY-SA 3.0", "p": "https://commons.wikimedia.org/w/index.php?curid=18484165"}, {"t": "Siomay Bandung", "c": "Gunawan Kartapranata", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/w/index.php?curid=50233179"}];
-const S = { at: AREAS['Depok']['Caturtunggal'], label:'Caturtunggal, Depok', r:3, kec:'Depok', current:null, qty:1, variant:null, from:'home' };
+const STORE_KEY = 'dekatin_seller_v1';
+let savedSeller = null;
+try { savedSeller = JSON.parse(localStorage.getItem(STORE_KEY) || 'null'); } catch {}
+const S = { at: AREAS['Depok']['Caturtunggal'], label:'Caturtunggal, Depok', r:3, kec:'Depok', current:null, qty:1, variant:null, from:'home', seller:savedSeller, myIds:[], editId:null, promoId:null, promoPkg:'1m', reportReason:'Nomor WA tidak aktif' };
 const $ = s => document.querySelector(s);
 const rp = n => 'Rp' + n.toLocaleString('id-ID');
 const km = (a,b) => { const R=6371, d=x=>x*Math.PI/180; const dl=d(b[0]-a[0]), dn=d(b[1]-a[1]); const h=Math.sin(dl/2)**2+Math.cos(d(a[0]))*Math.cos(d(b[0]))*Math.sin(dn/2)**2; return 2*R*Math.asin(Math.sqrt(h)); };
@@ -541,13 +687,13 @@ const fmtKm = d => { const m = Math.max(50, Math.round(d*20)*50); return m < 100
 function tile(p, cls){ return `<div class="${cls} ${p.light?'light':''}" style="background:var(${p.tone})">`; }
 
 function renderHome(){
-  const list = P.map(p => ({...p, d: km(S.at, p.at)})).filter(p => p.d <= S.r).sort((a,b) => a.d-b.d);
+  const list = P.map(p => ({...p, d: km(S.at, p.at)})).filter(p => p.d <= S.r).sort((a,b) => (Number(!!b.featured)-Number(!!a.featured)) || (Number(!!a.soldOut)-Number(!!b.soldOut)) || (a.d-b.d));
   $('#loc-label').textContent = S.label;
   document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.r === S.r)));
   $('#count').textContent = list.length ? `${list.length} jualan` : '';
   $('#grid').innerHTML = list.map(p => `
-    <button class="item" type="button" role="listitem" data-id="${p.id}" aria-label="${p.name}, ${rp(p.price)}, ${p.shop}, ${fmtKm(p.d)}">
-      ${tile(p,'tile')}<span class="km">${fmtKm(p.d)}</span>${p.img ? `<img src="${p.img}" alt="" loading="lazy">` : `<span class="dish">${p.dish}</span>`}</div>
+    <button class="item ${p.soldOut?'soldout':''}" type="button" role="listitem" data-id="${p.id}" aria-label="${p.name}, ${rp(p.price)}, ${p.shop}, ${fmtKm(p.d)}">
+      ${tile(p,'tile')}<span class="km">${p.soldOut?'Habis':fmtKm(p.d)}</span>${p.featured && !p.soldOut?'<span class="feat">Unggulan</span>':''}${p.img ? `<img src="${p.img}" alt="" loading="lazy">` : `<span class="dish">${p.dish}</span>`}</div>
       <div class="meta">
         <p class="price">${rp(p.price)}</p>
         <p class="pname">${p.name}</p>
@@ -608,6 +754,11 @@ function openDetail(id){
   $('#d-deliv-note').textContent = p.deliv ? 'Ongkos diatur lewat chat' : 'Tidak tersedia';
   (p.pick ? pick : deliv).checked = true;
   $('#note').value = '';
+  const waBtn = $('#wa-go');
+  waBtn.toggleAttribute('disabled', !!p.soldOut);
+  waBtn.style.pointerEvents = p.soldOut ? 'none' : '';
+  waBtn.style.opacity = p.soldOut ? '.45' : '';
+  waBtn.lastChild.textContent = p.soldOut ? ' Stok sedang habis' : ' Pesan via WhatsApp';
   syncWa(); show('v-detail');
   document.querySelector('#v-detail [data-back]').focus();
 }
@@ -649,9 +800,79 @@ document.querySelectorAll('[data-back]').forEach(b => b.addEventListener('click'
   const back = S.lastId && $(`.item[data-id="${S.lastId}"]`); (back || $('#btn-loc')).focus();
 }));
 
+function syncAuthUI(){
+  const logged = !!S.seller;
+  $('#sell-auth-guest').hidden = logged;
+  $('#sell-auth-user').hidden = !logged;
+  if (logged) {
+    $('#sell-auth-badge').textContent = S.seller.method === 'wa' ? '✓ Nomor WhatsApp terverifikasi' : '✓ Masuk dengan Google';
+    $('#sell-auth-sub').textContent = S.seller.label;
+    if (S.seller.phone && !$('#s-wa').value.trim()) $('#s-wa').value = S.seller.phone;
+  }
+}
+function loginSeller(method, label, phone){
+  S.seller = { method, label, phone: phone || '' };
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(S.seller)); } catch {}
+  syncAuthUI();
+  toast(method === 'wa' ? 'Masuk via OTP WhatsApp berhasil' : 'Masuk via Google berhasil');
+}
+function logoutSeller(){
+  S.seller = null;
+  try { localStorage.removeItem(STORE_KEY); } catch {}
+  syncAuthUI();
+}
+function getMineItems(){
+  if (!S.seller) return [];
+  const phoneWa = S.seller.phone ? S.seller.phone.replace(/\D/g,'').replace(/^0/,'62') : '';
+  return P.filter(p =>
+    S.myIds.includes(p.id) ||
+    (phoneWa && p.wa === phoneWa) ||
+    (S.seller.method === 'google' && p.id === 'dimsum')
+  );
+}
+function renderMine(){
+  const logged = !!S.seller;
+  $('#mine-guest').hidden = logged;
+  $('#mine-user').hidden = !logged;
+  if (!logged) return;
+  $('#mine-user-sub').textContent = `Masuk sebagai ${S.seller.label}`;
+  const mineItems = getMineItems();
+  $('#mine-list').innerHTML = mineItems.length
+    ? mineItems.map(p => `<li class="mine-item">
+        <div class="mine-top">
+          <div><b>${p.name}</b><span>${rp(p.price)} · ${p.soldOut ? 'Habis' : (p.featured ? 'Aktif · Unggulan' : 'Aktif')}</span></div>
+        </div>
+        <div class="mine-actions">
+          <button type="button" class="btn" data-edit="${p.id}">Edit</button>
+          <button type="button" class="btn" data-toggle="${p.id}">${p.soldOut ? 'Aktifkan' : 'Tandai habis'}</button>
+          <button type="button" class="btn promo" data-promo="${p.id}">${p.featured ? 'Unggulan ✓' : 'Promosikan'}</button>
+          <button type="button" class="btn danger" data-del="${p.id}">Hapus</button>
+        </div>
+      </li>`).join('')
+    : '<li class="mine-item"><div class="mine-top"><div><b>Belum ada produk</b><span>Tambahkan produk pertamamu kurang dari 2 menit.</span></div></div></li>';
+}
+
 /* Seller form */
-const openSell = () => { $('#s-kel').innerHTML = '<option value="">Pilih kelurahan</option>' + Object.entries(AREAS).map(([k,o]) => `<optgroup label="${k}">${Object.keys(o).map(n => `<option value="${k}|${n}">${n}</option>`).join('')}</optgroup>`).join(''); show('v-sell'); $('#s-shop').focus(); };
+const openSell = () => { $('#s-kel').innerHTML = '<option value="">Pilih kelurahan</option>' + Object.entries(AREAS).map(([k,o]) => `<optgroup label="${k}">${Object.keys(o).map(n => `<option value="${k}|${n}">${n}</option>`).join('')}</optgroup>`).join(''); syncAuthUI(); show('v-sell'); $('#s-shop').focus(); };
 $('#btn-sell').addEventListener('click', openSell);
+$('#s-login-wa').addEventListener('click', () => { $('#otp-code-wrap').hidden = true; $('#otp-sheet').showModal(); $('#otp-phone').focus(); });
+$('#s-login-google').addEventListener('click', () => loginSeller('google', 'ibu.ratna@gmail.com'));
+$('#s-logout').addEventListener('click', logoutSeller);
+$('#otp-send').addEventListener('click', () => {
+  const digits = $('#otp-phone').value.replace(/\D/g,'');
+  if (digits.length < 10) { toast('Masukkan nomor WhatsApp yang valid.'); return; }
+  $('#otp-code-wrap').hidden = false;
+  $('#otp-code').focus();
+  toast('Kode OTP demo dikirim ke WhatsApp (1234)');
+});
+$('#otp-verify').addEventListener('click', () => {
+  if ($('#otp-code').value.trim().length < 4) { toast('Masukkan 4 digit kode OTP.'); return; }
+  const raw = $('#otp-phone').value.trim();
+  $('#otp-sheet').close();
+  loginSeller('wa', raw, raw);
+  if (!$('#mine').hidden && $('#mine').open) renderMine();
+});
+$('#otp-cancel').addEventListener('click', () => $('#otp-sheet').close());
 $('#s-photo').addEventListener('change', e => {
   const f = e.target.files[0]; if (!f) return;
   const url = URL.createObjectURL(f); let img = $('#photo img'); if (!img) { img = document.createElement('img'); img.alt = 'Pratinjau foto produk'; $('#photo').appendChild(img); } img.src = url;
@@ -666,6 +887,11 @@ $('#s-geo').addEventListener('click', () => {
 function setErr(input, err, bad){ $(err).hidden = !bad; if (input) { $(input).classList.toggle('invalid', bad); $(input).setAttribute('aria-invalid', String(bad)); } return bad; }
 $('#sell-form').addEventListener('submit', e => {
   e.preventDefault();
+  if (!S.seller) {
+    const rawWa = $('#s-wa').value.trim();
+    if (rawWa.replace(/\D/g,'').length >= 10) loginSeller('wa', rawWa, rawWa);
+    else { $('#otp-code-wrap').hidden = true; $('#otp-sheet').showModal(); toast('Masuk 1 klik via OTP WhatsApp atau Google dulu.'); return; }
+  }
   const wa = $('#s-wa').value.replace(/\D/g,'');
   const bad = [
     setErr('#s-shop','#e-shop', !$('#s-shop').value.trim()),
@@ -679,28 +905,93 @@ $('#sell-form').addEventListener('submit', e => {
   if (firstBad) { $(firstBad).focus(); return; }
   const [kec, kel] = ($('#s-kel').value || 'Depok|Caturtunggal').split('|');
   const name = $('#s-name').value.trim(), shop = $('#s-shop').value.trim();
-  const item = { id:'new'+Date.now(), name, dish: name.split(' ').slice(0,2).join(' '), price: +$('#s-price').value.replace(/\D/g,''), unit:'per porsi', shop, area:`${kel}, ${kec}`, at: geo || AREAS[kec][kel], img: $('#photo img')?.src || null, tone:'--t-daun', pick: $('#s-pick').checked, deliv: $('#s-deliv').checked, wa: wa.replace(/^0/,'62'), vars:[], desc: $('#s-desc').value.trim() || 'Tanya detailnya lewat chat.' };
+  const vars = $('#s-vars').value.split(',').map(v => v.trim()).filter(Boolean);
+  const item = { id:'new'+Date.now(), name, dish: name.split(' ').slice(0,2).join(' '), price: +$('#s-price').value.replace(/\D/g,''), unit:'per porsi', shop, area:`${kel}, ${kec}`, at: geo || AREAS[kec][kel], img: $('#photo img')?.src || null, tone:'--t-daun', pick: $('#s-pick').checked, deliv: $('#s-deliv').checked, wa: wa.replace(/^0/,'62'), vars, desc: $('#s-desc').value.trim() || 'Tanya detailnya lewat chat.' };
   P.unshift(item);
+  S.myIds.unshift(item.id);
   const t = $('#ok-tile'); t.style.background = `var(${item.tone})`;
   $('#ok-dish').textContent = item.dish; $('#ok-dish').hidden = !!item.img; const oi = $('#ok-img'); oi.hidden = !item.img; if (item.img) { oi.src = item.img; oi.alt = item.name; } $('#ok-price').textContent = rp(item.price); $('#ok-name').textContent = item.name; $('#ok-shop').textContent = `${item.shop} · ${item.area}`;
   $('#ok-lead').textContent = 'Pembeli di sekitarmu sudah bisa melihat dan memesan lewat WhatsApp.';
   $('#ok-reach').innerHTML = `Terlihat oleh pembeli dalam <b>5 KM</b> dari ${kel}.`;
   const share = `Sekarang ${item.name} bisa dipesan lewat Dekat.in. ${rp(item.price)}, langsung chat aku ya: https://dekat.in/p/${item.id}`;
   $('#ok-share').href = `https://wa.me/?text=${encodeURIComponent(share)}`;
-  $('#ok-link').textContent = `dekat.in/u/${item.id.slice(-4)}-${shop.toLowerCase().split(' ').pop()}`;
+  $('#ok-link').textContent = `Tersimpan di akun (${S.seller.label})`;
   S.lastId = item.id;
   show('v-ok'); $('#ok-title').setAttribute('tabindex','-1'); $('#ok-title').focus();
 });
 $('#ok-view').addEventListener('click', () => { S.at = P[0].at; S.label = P[0].area; S.r = 3; show('v-home'); renderHome(); const b = $(`.item[data-id="${P[0].id}"]`); b && b.focus(); });
-$('#ok-copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText($('#ok-link').textContent); toast('Link tersalin'); } catch { toast('Salin manual: ' + $('#ok-link').textContent); } });
+$('#ok-manage').addEventListener('click', () => { renderMine(); $('#mine').showModal(); });
 
 $('#nav-home').addEventListener('click', () => { show('v-home'); renderHome(); });
-$('#nav-mine').addEventListener('click', () => { $('#mine').showModal(); $('#mine-link').focus(); });
+$('#nav-mine').addEventListener('click', () => { renderMine(); $('#mine').showModal(); });
 $('#mine-close').addEventListener('click', () => $('#mine').close());
-$('#mine-open').addEventListener('click', () => { const v = $('#mine-link').value.trim(); if (!/dekat\.in\/u\//.test(v)) { toast('Tempel link yang diawali dekat.in/u/'); return; } $('#mine').close(); toast('Di versi asli, link ini membuka halaman ubah produk.'); });
+$('#mine-wa').addEventListener('click', () => { $('#mine').close(); $('#otp-code-wrap').hidden = true; $('#otp-sheet').showModal(); $('#otp-phone').focus(); });
+$('#mine-google').addEventListener('click', () => { loginSeller('google', 'ibu.ratna@gmail.com'); renderMine(); });
+$('#mine-add').addEventListener('click', () => { $('#mine').close(); openSell(); });
+$('#mine-logout').addEventListener('click', () => { logoutSeller(); renderMine(); });
+$('#mine-list').addEventListener('click', e => {
+  const bToggle = e.target.closest('[data-toggle]');
+  const bEdit = e.target.closest('[data-edit]');
+  const bPromo = e.target.closest('[data-promo]');
+  const bDel = e.target.closest('[data-del]');
+  if (bToggle) {
+    const p = P.find(x => x.id === bToggle.dataset.toggle); if (!p) return;
+    p.soldOut = !p.soldOut; renderMine(); renderHome(); toast(p.soldOut ? 'Ditandai habis di etalase' : 'Produk diaktifkan lagi');
+  } else if (bEdit) {
+    const p = P.find(x => x.id === bEdit.dataset.edit); if (!p) return;
+    S.editId = p.id;
+    $('#edit-name').value = p.name;
+    $('#edit-price').value = p.price.toLocaleString('id-ID');
+    $('#mine').close();
+    $('#edit-sheet').showModal();
+    $('#edit-name').focus();
+  } else if (bPromo) {
+    const p = P.find(x => x.id === bPromo.dataset.promo); if (!p) return;
+    S.promoId = p.id;
+    $('#promo-sub').textContent = `Naikkan "${p.name}" ke baris paling atas etalase radius 3–5 KM.`;
+    $('#mine').close();
+    $('#promo-sheet').showModal();
+  } else if (bDel) {
+    const idx = P.findIndex(x => x.id === bDel.dataset.del); if (idx === -1) return;
+    const removed = P.splice(idx, 1)[0];
+    renderMine(); renderHome(); toast(`"${removed.name}" dihapus dari etalase`);
+  }
+});
+$('#edit-price').addEventListener('input', e => { const n = e.target.value.replace(/\D/g,''); e.target.value = n ? (+n).toLocaleString('id-ID') : ''; });
+$('#edit-save').addEventListener('click', () => {
+  const p = P.find(x => x.id === S.editId); if (!p) return;
+  const newName = $('#edit-name').value.trim();
+  const newPrice = +$('#edit-price').value.replace(/\D/g,'');
+  if (!newName || !newPrice) { toast('Nama dan harga produk harus diisi.'); return; }
+  p.name = newName; p.price = newPrice;
+  $('#edit-sheet').close();
+  renderHome(); renderMine(); $('#mine').showModal();
+  toast('Perubahan produk disimpan');
+});
+$('#edit-cancel').addEventListener('click', () => { $('#edit-sheet').close(); renderMine(); $('#mine').showModal(); });
+document.querySelectorAll('.promo-opt').forEach(btn => btn.addEventListener('click', () => {
+  S.promoPkg = btn.dataset.pkg;
+  document.querySelectorAll('.promo-opt').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+}));
+$('#promo-activate').addEventListener('click', () => {
+  const p = P.find(x => x.id === S.promoId); if (!p) return;
+  p.featured = true;
+  $('#promo-sheet').close();
+  renderHome();
+  toast(`Label Unggulan aktif (${S.promoPkg === '4m' ? '4 minggu · Rp35 rb' : '1 minggu · Rp10 rb'})`);
+});
+$('#promo-cancel').addEventListener('click', () => { $('#promo-sheet').close(); renderMine(); $('#mine').showModal(); });
+$('#btn-report').addEventListener('click', () => $('#report-sheet').showModal());
+$('#report-reasons').addEventListener('click', e => {
+  const b = e.target.closest('[data-reason]'); if (!b) return;
+  S.reportReason = b.dataset.reason;
+  $('#report-reasons').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+});
+$('#report-send').addEventListener('click', () => { $('#report-sheet').close(); toast(`Laporan "${S.reportReason}" dikirim ke tim moderasi`); });
+$('#report-cancel').addEventListener('click', () => $('#report-sheet').close());
 $('#btn-cred').addEventListener('click', () => { $('#cred-list').innerHTML = CREDITS.map(c => `<li><a href="${c.p}" target="_blank" rel="noopener">${c.t}</a><span>${c.c} · ${c.l}</span></li>`).join(''); $('#cred').showModal(); $('#cred-close').focus(); });
 $('#cred-close').addEventListener('click', () => $('#cred').close());
-['mine','cred'].forEach(id => $('#'+id).addEventListener('click', e => { if (e.target === $('#'+id)) $('#'+id).close(); }));
+['mine','cred','otp-sheet','edit-sheet','promo-sheet','report-sheet'].forEach(id => $('#'+id).addEventListener('click', e => { if (e.target === $('#'+id)) $('#'+id).close(); }));
 
 let tt; function toast(m){ const t = $('#toast'); t.textContent = m; t.hidden = false; clearTimeout(tt); tt = setTimeout(() => t.hidden = true, 2600); }
 
@@ -709,6 +1000,9 @@ const q = new URLSearchParams(location.search).get('state');
 renderHome();
 if (q === 'perm') { $('#grid').hidden = true; $('#credit-line').hidden = true; $('#count').textContent = ''; $('#perm').hidden = false; }
 if (q === 'empty') { S.kec='Mlati'; S.at = AREAS['Mlati']['Tlogoadi']; S.label = 'Tlogoadi, Mlati'; renderHome(); }
+if (q === 'sell') { openSell(); $('#s-shop').blur(); window.scrollTo(0,0); }
+if (q === 'mine') { loginSeller('wa', '0813 9277 5014', '0813 9277 5014'); renderMine(); $('#mine').showModal(); }
+if (q === 'promo') { loginSeller('wa', '0813 9277 5014', '0813 9277 5014'); S.promoId = 'dimsum'; $('#promo-sub').textContent = 'Naikkan "Dimsum ayam homemade" ke baris paling atas etalase radius 3–5 KM.'; $('#promo-sheet').showModal(); }
 </script>
 </body>
 </html>

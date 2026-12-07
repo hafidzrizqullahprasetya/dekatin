@@ -1,0 +1,14 @@
+SOURCE: Cover.pdf
+PAGES: 1
+
+--- PAGE 1 bounds=(0.0, 0.0, 1920.0, 960.0) ---
+Dekat.in
+Jualan tetangga di sekitarmu.
+Pesan langsung lewat
+WhatsApp.
+UI/UX & Design System MVP — etalase hyperlocal UMKM dalam radius 3–5
+KM, tanpa komisi, tanpa akun penjual.
+Kelompok Dekat.in · IKK TRPL UGM · November 2026
+Hafidz Rizqullah Prasetya · Pralambang Bhayangkara Yhudanto · Alfiz Desta Ariant Permana · Danny Setiawan
+Halaman: Foundations · Components · Screens · User Flow
+500 m

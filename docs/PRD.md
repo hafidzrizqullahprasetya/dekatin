@@ -53,7 +53,7 @@ Berikut 6 kutipan paling relevan dari hasil wawancara 10 responden pada dokumen 
 Berdasarkan kesepakatan rancangan pada dokumen 02, 03, 04, dan 05, prinsip-prinsip berikut bersifat non-negotiable dan tidak boleh dilanggar dalam pengembangan Dekat.in:
 1. **0% Komisi Transaksi (Zero Commission Fee):** Platform tidak memungut persentase komisi atau biaya admin apa pun dari nilai transaksi penjualan. 100% hasil penjualan menjadi hak utuh pedagang.
 2. **Tanpa Payment Gateway & Tanpa Sistem Escrow (Rekening Bersama):** Platform tidak memproses aliran uang transaksi di dalam sistem. Tidak ada pemotongan MDR (Merchant Discount Rate) dan tidak ada penahanan dana pedagang. Arus kas langsung masuk ke rekening pribadi atau tunai pedagang saat transaksi.
-3. **Tanpa Registrasi Akun dan Dasbor Rumit:** Penjual tidak dibebani proses pembuatan akun berbelit (username, password, verifikasi email berlapis) maupun dasbor manajemen inventaris berbasis desktop. Penjual cukup menggunakan formulir web ringkas dari peramban ponsel.
+3. **Masuk 1 Klik untuk Penjual (Tanpa Password & Dasbor Rumit):** Pembeli dapat menelusuri etalase dan memesan via WhatsApp tanpa login. Penjual tidak dibebani pendaftaran form panjang, pembuatan password, maupun dasbor inventaris rumit—cukup masuk 1 klik via **OTP WhatsApp** (1 kali verifikasi nomor aktif sekaligus otomatis mengisi kontak pesanan) atau **Login Google 1 klik** sebelum menayangkan atau mengelola produk di tab *Produkku*.
 4. **Fokus Hyperlocal Radius Mikro (<3–5 KM):** Platform memprioritaskan penemuan berbasis radius fisik terdekat untuk memastikan interaksi jual-beli berlangsung relevan antar-warga satu lingkungan.
 5. **Transaksi Dialihkan ke WhatsApp (Discovery Tool, Bukan Checkout Engine):** Fungsi platform dibatasi sebagai jembatan penemuan (discovery tool). Konfirmasi ketersediaan barang, kesepakatan harga, varian, dan pembayaran diselesaikan secara personal melalui chat WhatsApp via tombol direct 1-click.
 6. **Peniadaan Biaya Kurir Pihak Ketiga (Fokus Pemenuhan Mandiri):** Seluruh produk wajib memiliki kejelasan metode pemenuhan mandiri, yaitu diambil sendiri oleh pembeli (Self-Pickup) atau diantar langsung oleh pedagang (Antar Mandiri), guna mengeliminasi komponen ongkir kurir instan yang mahal.
@@ -103,18 +103,18 @@ Mengacu persis pada kuadran MUST HAVE tabel MoSCoW dokumen 05-mvp.md (Bagian 5),
   * Teks pesan otomatis mencantumkan sekurang-kurangnya: nama produk, jumlah default (1), metode pengambilan yang dipilih, dan sapaan pembuka.
   * Aksi berhasil membuka aplikasi WhatsApp pada perangkat ponsel pembeli atau WhatsApp Web pada peramban desktop.
 
-### 4.4. Formulir Unggah Cepat via HP (Tanpa Dasbor Rumit)
-* **Deskripsi:** Halaman formulir web sederhana berbasis peramban ponsel bagi penjual untuk menayangkan produk dengan memasukkan data pokok tanpa melalui registrasi akun, pembuatan kata sandi, atau pengelolaan dasbor toko komputer.
+### 4.4. Formulir Unggah Cepat via HP (Masuk 1 Klik OTP WhatsApp / Google)
+* **Deskripsi:** Halaman formulir web sederhana berbasis peramban ponsel bagi penjual untuk menayangkan produk dengan masuk 1 klik melalui OTP WhatsApp (1 kali) atau akun Google, tanpa pembuatan password atau pengelolaan dasbor toko komputer.
 * **User Story:**
   * Sebagai penjual rumahan,
-  * saya ingin mengunggah foto dan rincian produk jualan melalui formulir singkat di peramban ponsel,
-  * agar produk saya dapat langsung tayang di katalog lokal tanpa hambatan teknis pendaftaran akun yang rumit.
+  * saya ingin masuk cukup dengan OTP WhatsApp atau 1 klik Google lalu mengunggah foto dan rincian produk di ponsel,
+  * agar produk saya langsung tayang, aman dikelola di menu *Produkku*, dan tidak tertimpa atau hilang seperti tautan sekali pakai.
 * **Acceptance Criteria:**
-  * Formulir dapat diakses langsung tanpa proses login, registrasi akun pengguna, atau verifikasi email/nomor telepon yang memblokir alur.
-  * Formulir memuat field input wajib: Nama Usaha, Foto Produk, Nama Produk, Harga (angka), Nomor WhatsApp aktif, Titik Lokasi/Kelurahan Penjual (usulan), dan Opsi Pemenuhan.
+  * Penjual dapat masuk melalui **OTP WhatsApp** (4–6 digit, otomatis memverifikasi dan mengisi nomor WA aktif) atau **Login Google 1 klik** tanpa mengisi formulir registrasi panjang atau password.
+  * Formulir memuat field input wajib: Nama Usaha, Foto Produk, Nama Produk, Harga (angka), Nomor WhatsApp aktif (terisi otomatis jika masuk via OTP WA), Titik Lokasi/Kelurahan Penjual, dan Opsi Pemenuhan.
   * Formulir menyediakan fitur pengambilan foto langsung dari kamera ponsel atau galeri gambar.
   * Sistem melakukan validasi input mendasar di sisi klien: nomor WhatsApp valid, harga bernilai angka positif, serta foto dan nama produk tidak boleh kosong.
-  * Setelah tombol publikasi ditekan, data produk tersimpan dan langsung muncul pada katalog pencarian radius pembeli.
+  * Setelah tombol publikasi ditekan, data produk tersimpan di akun penjual, langsung muncul pada katalog pencarian radius pembeli, dan dapat diubah/ditandai habis/dihapus kapan saja dari menu *Produkku*.
 
 ### 4.5. Label Opsi Ambil Sendiri / Antar Lokal (Penanda Opsi Pengambilan)
 * **Deskripsi:** Penanda visual yang tegas pada setiap kartu produk yang menunjukkan metode pemenuhan pesanan yang disediakan penjual: apakah pembeli dapat mengambil sendiri ke lokasi penjual (Self-Pickup) atau dapat diantar langsung oleh penjual (Antar Mandiri).
@@ -135,20 +135,21 @@ Mengacu pada bagian 6 dokumen 05-mvp.md, berikut adalah alur pengguna bernomor u
 
 ### 5.1. Alur Pengguna Penjual (Seller Flow)
 1. Penjual membuka platform web Dekat.in melalui peramban pada ponsel pintar.
-2. Penjual menekan tombol "Tambah Jualan" atau "Jual Produk" pada halaman utama.
-3. Penjual mengisi formulir singkat unggah produk yang memuat:
+2. Penjual menekan tombol "Jual" atau "Produkku" pada bilah navigasi bawah.
+3. Jika belum masuk sesi, penjual melakukan **masuk 1 klik** menggunakan **OTP WhatsApp (1 kali)** atau **Login Google** (tanpa password dan tanpa form registrasi panjang). Jika masuk lewat OTP WhatsApp, nomor WA aktif otomatis terverifikasi dan terisi.
+4. Penjual mengisi formulir singkat unggah produk yang memuat:
    * Nama usaha / toko rumahan
    * Foto produk (unggah dari galeri atau kamera ponsel)
    * Nama produk
    * Harga jual (dalam Rupiah)
    * Deskripsi singkat produk
-   * Nomor WhatsApp aktif
-   * Penentuan lokasi usaha/penjual (menggunakan deteksi GPS lokasi saat ini atau memilih kelurahan/kecamatan) (usulan)
+   * Nomor WhatsApp aktif (terisi otomatis bila login OTP WhatsApp)
+   * Penentuan lokasi usaha/penjual (menggunakan deteksi GPS lokasi saat ini atau memilih kelurahan/kecamatan)
    * Pilihan metode pemenuhan pesanan (Bisa Ambil di Tempat / Bisa Diantar Penjual / Keduanya)
-4. Penjual menekan tombol "Tayangkan Produk".
-5. Produk langsung terbit dan tayang di katalog lokal tanpa melalui proses verifikasi rumit.
-6. Penjual menerima notifikasi pemesanan langsung dari calon pembeli berupa pesan obrolan di aplikasi WhatsApp dengan format rincian pesanan yang sudah terisi otomatis.
-7. Penjual membalas chat pembeli untuk mengonfirmasi ketersediaan stok, menyepakati waktu pengambilan/pengantaran, serta memberikan nomor rekening atau QRIS statis untuk pembayaran.
+5. Penjual menekan tombol "Tayangkan Produk".
+6. Produk langsung terbit di katalog lokal dan tersimpan otomatis di menu **Produkku** untuk diubah harga, ditandai habis, atau dihapus kapan saja.
+7. Penjual menerima notifikasi pemesanan langsung dari calon pembeli berupa pesan obrolan di aplikasi WhatsApp dengan format rincian pesanan yang sudah terisi otomatis.
+8. Penjual membalas chat pembeli untuk mengonfirmasi ketersediaan stok, menyepakati waktu pengambilan/pengantaran, serta memberikan nomor rekening atau QRIS statis untuk pembayaran.
 
 ### 5.2. Alur Pengguna Pembeli (Buyer Flow)
 1. Pembeli membuka platform web Dekat.in melalui peramban pada perangkat ponsel atau komputer.
@@ -181,13 +182,12 @@ Mengacu pada bagian 6 dokumen 05-mvp.md, berikut adalah alur pengguna bernomor u
    * Penanda metode pemenuhan pesanan (opsi radio/tombol untuk memilih: "Ambil Sendiri" atau "Diantar Penjual").
    * Tombol Call to Action utama: "Pesan via WhatsApp".
 4. **Layar 4 — Formulir Unggah Cepat Penjual (Quick Mobile Form):**
-   * Tampilan satu kolom yang ramah peramban ponsel.
+   * Tampilan satu kolom yang ramah peramban ponsel, diawali strip masuk cepat 1 klik (**OTP WhatsApp** atau **Login Google**) bila penjual belum masuk sesi.
    * Area unggah gambar (preview foto).
-   * Form isian: Nama Usaha, Nama Produk, Harga (Rp), Deskripsi Singkat, Nomor WhatsApp, Penentuan Lokasi (tombol "Ambil Koordinat Saya" dan dropdown Kelurahan), serta Kotak Centang Opsi Pemenuhan.
-   * Tombol utama: "Tayangkan Produk Sekarang".
-5. **Layar 5 — Konfirmasi Sukses Tayang (Publish Success):**
-   * Halaman status ringkas yang memberitahukan produk berhasil tayang.
-   * Tombol untuk melihat langsung tampilan produk di katalog dan tombol tautan bagikan (share link) ke media sosial/status WhatsApp penjual (usulan).
+   * Form isian: Nama Usaha, Nama Produk, Harga (Rp), Deskripsi Singkat, Nomor WhatsApp (terisi otomatis jika masuk lewat OTP WhatsApp), Penentuan Lokasi (tombol "Ambil Koordinat Saya" dan dropdown Kelurahan), serta Kotak Centang Opsi Pemenuhan.
+   * Tombol utama: "Tayangkan Produk".
+5. **Layar 5 — Konfirmasi Sukses Tayang (Publish Success) & Produkku:**
+   * Halaman status ringkas yang memberitahukan produk berhasil tayang, tombol bagikan ke status WhatsApp, tombol lihat di etalase, dan akses ke daftar **Produkku** milik akun penjual.
 
 ### 6.2. Field Data Minimal
 
@@ -323,11 +323,11 @@ Berdasarkan penelaahan komprehensif terhadap dokumen 02, 03, 04, dan 05, ditemuk
 3. **Kontradiksi Konsep "Terverifikasi/Terkurasi" vs "Tanpa Verifikasi Rumit":**
    * Di dokumen `04-vpc-bmc.md` blok *Key Resources* dan *Key Activities*, tertulis: *"Basis data profil pedagang dan katalog produk lokal yang terverifikasi"* serta *"Kurasi, verifikasi keaslian, dan pembaruan data produk UMKM lokal"*.
    * Sebaliknya, di dokumen `05-mvp.md` (Alur Penjual) dan dokumen 04 (*Value Map*), ditekankan bahwa produk *"langsung tayang di katalog lokal tanpa verifikasi rumit"* dan *"tanpa sistem registrasi rumit"*.
-   * *Masalah Terbuka:* Mekanisme "langsung tayang tanpa verifikasi" sangat rentan disalahgunakan untuk spam, nomor WhatsApp fiktif, produk ilegal/tidak pantas, atau penipuan harga. Belum ada mekanisme kurasi moderasi pasca-tayang yang dirumuskan untuk mengatasi risiko ini.
+   * *Keputusan Revisi PRD:* Pembeli tetap tanpa login, sedangkan penjual menggunakan **masuk 1 klik via OTP WhatsApp (verifikasi nomor aktif otomatis) atau Login Google** untuk mencegah spam, nomor fiktif, dan penyalahgunaan tanpa membebani penjual dengan form registrasi panjang.
 
-4. **Ketiadaan Mekanisme Manajemen Produk Penjual (Edit & Hapus Produk):**
-   * MVP menetapkan prinsip "tanpa pembuatan akun dan tanpa dasbor".
-   * *Masalah Terbuka:* Jika penjual tidak memiliki akun atau sesi login, bagaimana cara penjual mengubah harga, memperbarui foto, menandai produk sedang habis, atau menghapus produk yang sudah tidak dijual? Jika harus mengunggah ulang, hal ini akan memicu duplikasi data produk usang di etalase pembeli.
+4. **Mekanisme Manajemen Produk Penjual (Edit & Hapus Produk):**
+   * Dokumen awal sempat mengusulkan pengelolaan tanpa akun memakai tautan khusus, namun rawan hilang bagi pengguna awam dan memicu produk duplikat (*orphan data*).
+   * *Keputusan Revisi PRD:* Produk ditautkan ke sesi penjual yang masuk via OTP WhatsApp atau Google sehingga seluruh dagangan dapat dikelola (ubah harga, tandai habis, hapus) kapan saja melalui menu **Produkku** di perangkat mana pun.
 
 5. **Ketiadaan Input Lokasi Penjual pada Alur Formulir Unggah MVP:**
    * Fitur 1 (Pendeteksi Lokasi & Filter Radius) menuntut penghitungan jarak fisik matematis antara pembeli dan penjual (<3–5 KM).
@@ -345,9 +345,9 @@ Berdasarkan penelaahan komprehensif terhadap dokumen 02, 03, 04, dan 05, ditemuk
 8. **Anomali Penggabungan Responden Wawancara pada Dokumen 03:**
    * Pada tabel ringkasan wawancara dokumen `03-customer-discovery.md` baris 36, data Responden 9 (Bu Sri, 52 tahun) dan Responden 10 (Arif, 24 tahun) tergabung dalam satu baris sel tabel markdown tanpa pemisah baris tabel yang benar, sehingga data profil dan kutipan Arif terselip di ujung teks Bu Sri.
 
-9. **Tantangan Operasional Fitur Promosi Berbayar (Featured Listing) Tanpa Akun:**
+9. **Tantangan Operasional Fitur Promosi Berbayar (Featured Listing):**
     * Di dokumen `04-vpc-bmc.md` (Revenue Streams) dan `05-mvp.md` (Roadmap Fase 4), terdapat rencana monetisasi *Featured Listing* seharga Rp10.000/minggu.
-    * Karena platform tidak memiliki akun penjual dan tidak memiliki payment gateway terintegrasi, proses pembayaran, verifikasi transfer manual, serta aktivasi status promosi berbayar berpotensi menimbulkan beban operasional manual yang sangat tinggi bagi pengelola.
+    * Dengan masuk 1 klik (OTP WhatsApp / Google), riwayat produk penjual tercatat per akun sehingga aktivasi *Featured Listing* lebih mudah dilacak oleh admin saat masih memakai transfer/QRIS statis sebelum beralih ke QRIS dinamis.
 
 10. **Ketiadaan Visibilitas Konversi Transaksi Nyata:**
     * Karena platform hanya bertindak sebagai discovery tool dan mengalihkan pembeli ke WhatsApp, Dekat.in tidak memiliki data pencatatan apakah pesanan yang dikirimkan via WhatsApp berakhir dengan transaksi jual-beli nyata, dibatalkan, atau tidak direspons oleh penjual. Metrik yang dapat dipantau sistem murni sebatas klik tombol pesan (*click-through rate*).

@@ -1,0 +1,2098 @@
+SOURCE: [IKK] Kelompok Dekat.in — Dokumentasi Tugas & Proyek Bisnis.pdf
+PAGES: 48
+
+--- PAGE 1 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Tugas IKK (Creative Thinking & Problem Identification)
+Kelompok: Dekat.in
+Anggota:
+1) Hafidz Rizqullah Prasetya 24/535493/SV/24243
+2) Pralambang Bhayangkara Yhudanto 24/536223/SV/24414
+3) Alfiz Desta Ariant Permana 24/543220/SV/25173
+4) Danny Setiawan 24/541304/SV/24894
+1. Masalah yang ditemukan
+Rumusan masalah
+1. UMKM kecil dan penjual rumahan kesulitan membuat produknya terlihat oleh calon
+pembeli. Jangkauan organik mereka di media sosial terbatas, sementara biaya promosi
+berbayar terlalu mahal untuk skala usaha kecil.
+2. Pelaku UMKM mikro dan penjual rumahan kesulitan mengetahui keuntungan secara
+akurat karena pencatatan keuangan yang masih menyatu dengan uang pribadi, serta
+ketidakmampuan menghitung HPP (Harga Pokok Penjualan) secara terstruktur.
+3. Banyak penjual rumahan yang hanya menentukan harga jual berdasarkan harga
+kompetitor saja tanpa memperhitungkan biaya tersembunyi, seperti biaya listrik rumah,
+tenaga kerja sendiri, penyusutan alat, hingga biaya packing.
+Bagaimana masalah ini ditemukan
+Kami menemukan masalah ini dari membaca percakapan di Threads pada 6 September
+2026. Yang menarik perhatian kami bukan satu dua keluhan, tapi pola yang sama muncul
+berulang dari akun-akun yang tidak saling kenal.
+Pertama, seller kecil meminta bantuan jangkauan secara manual. Seorang ibu penjual
+daging giling membuat post "Tolong Bantu Larisin Jualanku" yang dapat 2.420 likes dan 299
+balasan. Isi balasannya mayoritas pertanyaan soal lokasi, ongkir, dan area pengiriman. Artinya
+minat beli sebenarnya ada. Yang tidak ada adalah saluran untuk menjangkau orang-orang itu.
+Kedua, seller saling menolong lewat cara manual. Post "Sesama UMKM, mutualan yukk"
+memicu puluhan balasan dari penjual yang saling follow dan like satu sama lain, murni supaya
+
+--- PAGE 2 bounds=(0.0, 0.0, 612.0, 792.0) ---
+postingannya tidak tenggelam di algoritma. Kalimat "Jangankan 50 orderan, 100 like aja susah"
+kami temukan di minimal tiga akun berbeda.
+Ketiga, visibilitas mereka bergantung pada kebaikan orang asing. Banyak post ditutup
+dengan "Gak beli gapapa, bantu like aja boleh?". Ada yang jualan pakai sistem, ada yang cuma
+berharap dikasihani.
+Terakhir, komplain soal algoritma dan ongkir ikut muncul. Post "viewsku anjlok,
+sepertinya algoritma threads tidak berpihak padaku" dapat 219 balasan, sementara perdebatan
+ongkir 28 ribu yang viral menunjukkan biaya distribusi ikut menggerus margin kecil [1].
+Dari fenomena di media sosial dan komunitas UMKM rumahan, pola keluhan yang
+sering muncul adalah “Omzet kelihatan ramai/besar, tapi uangnya tidak pernah kelihatan pas
+mau mutar modal lagi”. Banyak penjual rumahan hanya menentukan harga berdasarkan harga
+kompetitor tanpa memperhitungkan biaya tersembunyi (listrik rumah, tenaga kerja sendiri,
+penyusutan alat, hingga biaya packing) [2].
+Mengapa masalah ini masih ada sampai sekarang
+Algoritma media sosial berpihak pada konten yang sudah ramai. Seller kecil tanpa
+followers tidak pernah dapat momentum awal, karena momentum itu justru yang mereka
+butuhkan.
+Iklan berbayar bukan pilihan yang masuk akal. Budget minimum per kampanye bisa
+ratusan ribu, sementara margin pedagang rumahan tipis.
+Marketplace besar sebenarnya sudah ada, tapi tidak menjawab masalah "ditemukan". Di
+marketplace, seller kecil bersaing dengan ribuan toko serupa di halaman pencarian yang sama.
+Produknya terdaftar, tapi tidak terlihat.
+Yang paling mendasar: tidak ada sarana koneksi lokal yang terstruktur. Post "tolong
+pertemukan aku dengan orang yang cari supplier cardigan knit lokal" mendapat 256 balasan.
+Seller, supplier, dan pembeli sebenarnya saling mencari, tapi pertemuannya terjadi lewat utas
+media sosial secara manual [1].
+Aplikasi POS/Kasir yang terlalu kompleks, pada umumnya dirancang untuk toko
+fisik/kasir dengan fitur yang terlalu rumit bagi penjual rumahan.
+
+--- PAGE 3 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Rumus keuangan umum terasa membingungkan bagi pelaku usaha mikro, kemudian uang
+hasil jualan harian sering langsung dipakai untuk belanja kebutuhan dapur atau harian tanpa
+dipisah [2].
+2. Penggalian masalah dengan 5W1H
+Contoh kasus yang kami pakai: penjual rumahan yang jualannya sepi.
+Elemen Pertanyaan Jawaban analisis
+WHAT Apa masalahnya? Produk UMKM kecil tidak terlihat oleh calon
+pembeli yang sebenarnya membutuhkannya.
+WHO Siapa yang
+mengalami?
+Penjual rumahan dan UMKM mikro: ibu rumah
+tangga, mahasiswa, pekerja sampingan. Semuanya
+jualan tanpa tim marketing.
+WHERE Di mana terjadi? Media sosial (Threads, Instagram), marketplace
+besar, dan lingkungan offline lokal.
+WHEN Kapan terjadi? Setiap hari. Makin ketat algoritma dan makin padat
+marketplace, makin terasa.
+WHY Mengapa terjadi? Jangkauan organik dibatasi algoritma, iklan
+berbayar mahal, marketplace tidak memberi
+visibilitas khusus untuk seller baru, dan tidak ada
+ruang koneksi lokal yang terstruktur.
+HOW Bagaimana
+prosesnya
+sekarang?
+Seller posting manual sambil minta like/share,
+saling follow antar-seller, atau beli jasa "naik
+views" yang belum tentu aman. Sebagian
+diam-diam menyerah.
+Hasil penggalian: masalah yang awalnya kabur jadi spesifik. Ini bukan soal "jualan sepi" secara
+umum, tapi kegagalan di tahap paling awal rantai penjualan. Produknya tidak pernah terlihat oleh
+orang yang tepat.
+
+--- PAGE 4 bounds=(0.0, 0.0, 612.0, 792.0) ---
+3. Penilaian potensi masalah
+Kriteria Pertanyaan evaluasi Analisis
+Seberapa
+sering?
+Seberapa sering masalah
+terjadi?
+Sangat sering. Setiap seller baru
+mengalaminya sejak hari pertama, dan
+berulang setiap kali dia posting. Pola
+keluhannya muncul dari banyak akun
+berbeda.
+Dampak? Apa dampaknya? Besar, karena menyangkut mata
+pencaharian. Jualan sepi berarti
+penghasilan nol, padahal produk dan
+tenaga sudah dikeluarkan.
+4.
+Solusi saat
+ini?
+Apakah ada solusi saat
+ini?
+Ada, tapi tidak memadai: iklan berbayar
+mahal, jasa boosting berisiko dan
+melanggar ketentuan platform, dan
+mutualan manual tidak efektif.
+Solusi lebih
+baik?
+Apakah customer butuh
+solusi lebih baik?
+Ya. Seller kecil butuh saluran visibilitas
+yang murah atau gratis, terstruktur, dan
+berpihak pada usaha kecil.
+Kesimpulan LAYAK DIGALI? Potensial. Masalahnya besar, terjadi
+terus-menerus, dialami sangat banyak
+orang, dan solusi yang ada buruk atau
+mahal.
+Teknik ideasi yang digunakan
+Teknik 1 (How Might We (HMW))
+Dari rumusan masalah di atas, kami merumuskan pertanyaan peluang:
+How might we membantu UMKM kecil dan penjual rumahan agar produknya terlihat oleh calon
+pembeli yang tepat, tanpa biaya promosi yang membebani?
+
+--- PAGE 5 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Kami juga menurunkan beberapa variasi pertanyaannya: bagaimana membuat produk UMKM
+lokal muncul di depan orang yang sedang butuh, bagaimana memanfaatkan komunitas lokal
+sebagai mesin promosi organik, dan bagaimana memberi seller kecil kesempatan yang sama
+dengan seller besar dalam hal visibilitas.
+Teknik 2 (Brainstorming)
+Aturan brainstorming yang kami pegang: kumpulkan sebanyak mungkin ide dulu, jangan dinilai
+bagus atau jelek. Dari pertanyaan HMW di atas, kami mendapat lima alternatif solusi.
+No Alternatif solusi Gambaran singkat
+A1 Katalog UMKM
+lokal per daerah
+Web atau aplikasi direktori UMKM yang
+dikelompokkan per kota/kecamatan. Pembeli pilih
+daerahnya, lalu lihat semua jualan di sekitarnya.
+A2 Marketplace dengan
+rotasi adil
+Marketplace sederhana di mana setiap produk dapat
+slot tampilan merata, bukan berdasarkan jumlah
+followers atau iklan.
+A3 Matchmaking
+supplier–penjual–pe
+mbeli
+Platform koneksi: pemilik modal cari supplier,
+penjual cari grosir, pembeli cari produk lokal.
+Menggantikan mutualan manual dengan sistem.
+A4 Tool promosi organik
+otomatis
+Aplikasi pembantu yang membuatkan caption, jadwal
+posting, dan hashtag terbaik untuk seller kecil, supaya
+kontennya lebih berpeluang naik di algoritma.
+A5 Titik kumpul untuk
+menekan ongkir
+Pengelompokan pesanan per komunitas, kampus, atau
+perumahan. Beberapa pembeli satu area digabung
+supaya ongkir dibagi.
+
+--- PAGE 6 bounds=(0.0, 0.0, 612.0, 792.0) ---
+5. Pemilihan solusi terbaik
+Kriteria A1
+Katalog
+Lokal
+A2
+Rotasi
+Adil
+A3
+Matchmaking
+A4 Tool
+Promosi
+A5 Titik
+Kumpul
+Menjawab
+masalah inti
+(terlihat oleh
+pembeli yang
+tepat)
+✅ ✅ ⚠ lebih ke
+B2B
+⚠ tidak
+dijamin
+algoritma
+⚠ hanya
+ongkir
+Mudah
+dijelaskan dan
+diadopsi seller
+kecil
+✅ ✅ ⚠ butuh
+edukasi
+✅ ⚠ butuh
+koordinasi
+Bisa dimulai
+kecil (MVP
+sederhana)
+✅ ❌
+❌ kompleks ✅ ❌
+butuh
+sistem
+pembay
+aran
+logistik
+rumit
+Tidak tabrakan
+langsung dengan
+Shopee dkk.
+✅ ❌ ✅ ✅ ⚠
+Potensi
+dikembangkan
+lanjut
+✅ peta,
+rating,
+pesan
+✅ ✅ ⚠
+✅
+tergantun
+g
+platform
+Kami memilih A1, katalog UMKM lokal per daerah, dengan tiga alasan.
+Pertama, ia menjawab lapisan masalah yang paling dasar. Orang tidak membeli bukan
+karena tidak mau, tapi karena tidak tahu. Kedua, MVP-nya sederhana (direktori web) tapi jalur
+
+--- PAGE 7 bounds=(0.0, 0.0, 612.0, 792.0) ---
+pengembangannya jelas: bisa ditambah peta, ulasan, pesan langsung, sampai titik kumpul ongkir.
+Ketiga, ia tidak bersaing langsung dengan marketplace besar, karena mengisi celah discovery
+lokal yang belum ada pemain kuatnya.
+Masalah dan solusi yang kami pilih untuk dikembangkan pada pertemuan berikutnya:
+●
+Masalah: UMKM kecil sulit terlihat oleh calon pembeli karena jangkauan organik
+terbatas dan promosi berbayar mahal.
+●
+Solusi: katalog UMKM lokal per daerah, yaitu direktori digital yang membuat setiap
+jualan kecil dapat ditemukan orang di sekitarnya.
+6. Refleksi
+Dari tugas ini kami belajar bahwa masalah terbaik tidak datang dari pertanyaan "ingin
+membuat aplikasi apa", tapi dari melihat di mana orang-orang nyata berjuang. Dalam kasus
+kami, itu kelihan seller kecil yang muncul berulang di media sosial.
+Teknik 5W1H terbantu saat masalah masih kabur. "Jualan sepi" terdengar seperti keluhan biasa,
+tapi setelah digali jadi spesifik: produk tidak pernah terlihat oleh orang yang tepat.
+HMW mengubah keluhan jadi pertanyaan peluang, dan brainstorming yang bebas dari penilaian
+menghasilkan lima alternatif yang saling melengkapi sebelum kami memilih satu secara objektif.
+Lampiran bukti riset (Threads, 6 September 2026)
+Post Bukti Engagement
+threads.com/@ummuwihdah/post/D
+c7gfI5ATb7
+"Tolong Bantu Larisin
+Jualanku", ibu penjual daging
+giling minta bantuan
+jangkauan. Balasannya
+dominan nanya lokasi dan
+ongkir.
+2.420 likes,
+299 reply
+threads.com/@kukibysa/post/Dc7Gt
+F-kntB
+"Sesama UMKM, mutualan
+yukk". Seller saling follow agar
+tidak tenggelam di algoritma.
+66 reply
+
+--- PAGE 8 bounds=(0.0, 0.0, 612.0, 792.0) ---
+threads.com/@karin.permata/post/D
+c6C_p-j9QD
+threads.com/@ichanabilaaa/post/DU
+W5S4zAcE_
+threads.com/@dolpinresya/post/Dc8
+mgU_E7zJ
+Pola 3 akun berbeda (@shafnaanm,
+@cloudyybake_, @danesha_snacks)
+"viewsku anjlok, algoritma
+tidak berpihak". Seller minta
+dibantu like.
+"tolong pertemukan aku dengan
+orang yang cari supplier
+cardigan knit". Pencarian
+koneksi bisnis lewat utas.
+"Gak apa2 belum beli guys,
+bantu lope-lope aja". Visibilitas
+bergantung pada kebaikan
+orang.
+"Jangankan 50 orderan, 100
+like aja susah". Keluhan identik
+berulang.
+219 reply
+256 reply
+—
+—
+
+--- PAGE 9 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Tugas IKK — Riset Pasar & Customer Discovery (Wawancara & Validasi Lapangan)
+Kelompok: Dekat.in
+Anggota:
+1) Hafidz Rizqullah Prasetya 24/535493/SV/24243
+2) Pralambang Bhayangkara Yhudanto 24/536223/SV/24414
+3) Alfiz Desta Ariant Permana 24/543220/SV/25173
+4) Danny Setiawan 24/541304/SV/24894
+1. TUGAS PERTEMUAN 03: RISET PASAR & CUSTOMER DISCOVERY
+(V ALIDASI LAPANGAN)
+2. Target User Awal
+Pelaku UMKM Mikro dan penjual rumahan (seperti ibu rumah tangga, mahassiwa, dan
+pekerja sampingan) yang berjualan tanpa tim marketing dan tidak memiliki anggaran
+untuk iklan berbayar.
+3. Customer Persona Awal
+a. Nama Persona: Ibu Rina (35 Tahun), penjual frozen food rumahan.
+b. Karakteristik & Perilaku: Berjualan secara mandiri. Sangat bergantung pada
+media sosial dengan membuat post seperti “Tolong bantu larisin jualanku” atau
+melakukan mutualan dengan sesama seller agar postingannya tidak tenggelam
+oleh algoritma.
+c. Asumsi Kendala: Gaptek (gagap teknologi) dalam menggunakan aplikasi
+marketplace besar dan merasa platform yang ada terlalu rumit.
+4. Hasil Customer Interview
+Kami telah melakukan penggalian data melalui wawancara secara langsung kepada 10
+orang calon pengguna dimana terdiri dari 6 penjual mikro/rumahan dan 4 pembeli lokal.
+
+--- PAGE 10 bounds=(0.0, 0.0, 612.0, 792.0) ---
+3.1. Ringkasan Profil dan Temuan Wawancara 10 Calon Pengguna
+No
+Nama Responden
+(Usia) Kategori Pengguna Lokasi Temuan Utama &
+Pernyataan Kunci
+1 Bu Ningsih (44)
+Penjual Katering
+Rumahan dan Snack
+Box
+Mlati,
+Sleman
+"Kalau jualan makanan
+basah/snack box begini,
+pasarnya harus yang
+dekat-dekat aja mas,
+maksimal 5KM biar gak basi
+di jalan. Masalahnya warga
+perumahan sebelah aja
+banyak yang gak tahu saya
+jualan katering"
+2 Rian (21) Mahasiswa / Penjual
+Thrift & Knitwear
+Pogung,
+Sleman
+"Jualan knitwear atau thrift
+di Threads sering ditanyain
+lokasi. Begitu tahu di Jogja,
+banyak yang minta COD atau
+kirim sameday. Tapi susah
+nemuin audiens yang beneran
+sekota kalau cuma ngandelin
+hastag.
+"
+3 Mbak Sarah (27) Penjual Dessert Box
+dan Brownies Panggang
+Depok,
+Sleman
+"Mau daftar ojol makanan
+potongannya bikin pusing
+kalau jualan dari kos/rumah.
+Saya cuma posting status WA
+sama minta tolong teman
+repost. Kalau lagi gak ada
+yang di share, seharian bisa
+nol order.
+"
+4 Pak Dedi (49)
+Pengerajin Sambal
+Botol dan Keripik
+Tempe
+Kasihan,
+Bantul
+"Saya gapyek kalau harus
+ngisi dashboard toko online
+yang banyak formnya. yang
+penting buat saya itu orang
+tahu nomor WA saya, tahu
+dengan daganagan saya
+dimana, terus langsung chat
+WA"
+5 Ibu Ratna (38)
+Penjual Frozen Food
+dan Dimsum
+Homemade
+Ngaglik,
+Sleman
+"Keluhan terbesar pembeli itu
+ongkir. Kemarin ada yang
+mau beli dimsum 30 ribu, pas
+cek ongkir instan ternyata 22
+ribu karena beda kecamatan
+
+--- PAGE 11 bounds=(0.0, 0.0, 612.0, 792.0) ---
+[no text]
+
+--- PAGE 12 bounds=(0.0, 0.0, 612.0, 792.0) ---
+dan jauh. Akhirnya batal.
+Padahal kalau ada pembeli
+radius 2 km kan bisa saya
+anterin gratis pas sore"
+"Musim wisuda sering ada
+mahasiswa cari buket
+5. Hasil Observasi
+dadakan. Meraka butuh tahu
+6 Fajar (26) a. Temuan dari Pengamatan Langsung
+Pengrajin Buket Wisuda
+Caturtunggal
+siapa pembuat buket paling
+dan Hampers
+, Sleman
+dekat dengan lokasi
+Observasi Media Sosial: Strategi saling follow/like antar seller (“Sesama UMKM
+kampus/kosan mereka, biar
+mutualan yukk”) memang meningkatkan angka views, tapi tidak mendatangkan
+bisa langsung di ambil sendiri
+dalam hitungan jam.
+"
+penjualan nyata karena audiens tersebar secara acak di seluruh Indonesia.
+b. Dokumentasi
+"Sering mager keluar cari
+makan atau jajanan ringan,
+Berikut adalah bukti riset keluhan seller di Threads seperti utas pencarian koneksi
+taoi kalau buka aplikasi
+7 Dimas (21) bisnis lokal dan keluhan mengenai algoritma yang membatasi jangkauan organik.
+Pembeli (Mahasiswa
+Kaliurang
+delivery kenanya mahal di
+kos)
+KM5
+ongkir plus biaya layanan.
+Padahal pengen tau tetangga
+kos atau gang sebelah ada
+jualan lau atau cemilan apa.
+"
+8 Mbak Linda (32) Pembeli (Ibu rumah
+tangga/WFH)
+Seturan,
+Sleman
+"Saya lebih senang beli sayur
+potong siap masak atau lauk
+matang dari ibu-ibu rumahan
+sekitar. Lebih bersih dan
+fresh. Masalahnya saya cuma
+tahu dari mulut ke mulut, gak
+ada satu tempat yang
+ngerangkum jualan tetangga.
+"
+9 Bu Sri (52) Penjual Jamu
+Tradisional dan Herbal
+Kotagede,
+Yogyakarta
+"Jualan saya langganan
+orang-orang tua sekitar sini
+saja. Pengen dapet pembeli
+anak-anak muda atau pekerja
+kantoran baru, tapi gak ngerti
+cara promosi selain nitip di
+warung tetangga.
+"
+10
+Arif (24)
+Pembeli (Pekerja Kantoran /
+Pendatang Baru di Kos)
+Condongcatur, Sleman
+"Sebagai anak rantau baru di
+
+--- PAGE 13 bounds=(0.0, 0.0, 612.0, 792.0) ---
+6. Hasil Validasi
+a. Apa yang sesuai dengan asumsi? Asumsi bahwa penjual rumahan frustasi
+dengan algoritma media sosial dan membutuhkan platform visibilitas lokal yang
+sederhana terbukti valid.
+b. Apa yang berbeda? Asums bahwa “gaptek” menggunakan marketplace ternyata
+tidak valid. Kendala utama mereka di marketplace adalah persaingan algoritma
+pencarian dan tingginya potongan admin, bukan ketidakmampuan penggunaan
+aplikasi.
+c. Apa temuan penting? Visibilitas yang luas (viral secara nasional dan sosial
+media) sering kali berujung sia-sia karena terbentur masalah ongkir(ongkos
+kirim). Penjual rumahan jauh lebih membutuhkan hyperlocal discovery
+(ditemukan oleh orang di radius terdekat mereka).
+7. Customer Persona Setelah Validasi
+●
+●
+Nama Persona : Ibu Rina (35 Tahun), penjual frozen food rumahan.
+Perubahan Karakteristik : Melek teknologi namun sangat pragmatis. Ia lelah
+karena engagement di media sosial tidak menghasilkan konversi akibat mahalnya
+
+--- PAGE 14 bounds=(0.0, 0.0, 612.0, 792.0) ---
+ongkir. Ia membutuhkan etalase digital berbasis area lokal dimana pembeli
+terdekat bisa menemukannya dan langsung bertransaksi via WhatsApp (tanpa
+potongan aplikasi).
+8. Problem Statement Setelah Validasi
+Pelaku UMKM dan penjual rumahan kesulitan ditemukan oleh calon pembeli di
+radius tempat tinggal terdekatnya (kurang dari 5 km) karena jangkauan status chat yang
+terbatas dan algoritma media sosial yang tidak memprioritaskan lokasi mikro. Sementara
+itu, pembeli lokal kesulitan mencari alternatif produk rumahan yang segar, terjangkau,
+dan bebas dari biaya komisi aplikasi serta beban ongkos kirim yang mahal.
+9. Solusi Setelah Disempurnakan
+Ide awal “Katalog UMKM Lokal per Daerah” disempurnakan menjadi Platform
+Etalase Hyperlocal (Berbasis Radius).
+Platform ini berupa kategori digital sederhana yang mendeteksi lokasi pembeli da
+menyampaikan katalog UMKM dalam radius terdekat (misal <3KM). Untuk menghindari
+potongan biaya layanan yang memberatkan seller kecil, aplikasi ini tidak memiliki fitur
+keranjang belanja/pembayaran di dalam aplikasi (checkout in app), melainkan
+menggunakan tombol “Chat & Beli via WhatsApp” yang langsung menghubungkan
+pembeli dan penjual.
+10. Perbandingan Sebelum vs Sesudah
+Aspek Rancangan Sebelum Validasi
+(Asumsi Awal)
+Sesudah Validasi
+(Temuan Lapangan)
+Cakupan Wilayah Mengelompokkan produk
+secara luas per tingkat
+kota/kabupaten.
+Fokus Hyperlocal:
+Berbasis radius kilometer
+terdekat dan filter per
+tingkat
+kecamatan/kelurahan.
+Mekanisme Transaksi Keranjang belanja web
+(checkout system) dan
+integrasi gerbang
+pembayaran otomatis
+(payment gateway).
+1-Click Direct Chat
+WhatsApp: Langsung
+menghubugi oenjual
+dengan teks pesanan
+otomatis.
+
+--- PAGE 15 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Sistem Penjual Registrasi akun toko
+dengan dashboard admin
+inventaris stok multi-fitur
+layaknya marketplace.
+Formulir Cepat Ponsel
+Pintar: Unggah instan
+tanpa proses pendaftaran
+rumit, disesuaikan dengan
+penjual yang tidak
+mengoperasikan PC.
+Penyelesaian Masalah
+Ongkir
+Ongkos kirim diserahkan
+sepenuhnya ke tarif kurir
+logistik online standar.
+Pilihan Pengambilan
+Mandiri & Antar Lokal:
+Menyediakan label “Ambil
+di Tempat” dan “ Antar
+Sendiri” untuk meniadakan
+ongkir kurir pihak ketiga.
+Fungsi Utama Platform Platform tempat transaksi
+berlangsung dari awal
+hingga selesai
+(marketplace end-to-end).
+Platform jembatan
+penemuan (discovery tool)
+yang mempertemukan
+kebutuhan lokal dan
+mengalirkannya ke
+percakapan nyata.
+11. Kesimpulan
+Proses Customer Discovery melalui wawancara langsung kepada 10 calon
+pengguna (6 penjual mikro/rumahan dan 4 pembeli lokal) serta observasi lapangan secara
+fundamental mengubah arah strategi Kelompok Dekat.in:
+1. Masalah utama penjual rumahan bukanlah "gaptek", melainkan persaingan
+algoritma pencarian marketplace yang menenggelamkan toko baru, serta
+tingginya potongan komisi admin yang menggerus margin usaha kecil.
+2. Penjualan lewat media sosial nasional berujung sia-sia karena terbentur ongkos
+kirim logistik yang sering kali lebih mahal daripada harga produk itu sendiri.
+Pembeli dan penjual sama-sama membutuhkan "Hyperlocal Discovery" (radius
+<5 KM).
+3. Penyempurnaan konsep dari marketplace konvensional menjadi Platform Etalase
+Hyperlocal Berbasis Radius dengan Direct WhatsApp Order memberikan solusi
+yang realistis: tanpa potongan komisi (0% admin fee), tanpa biaya kurir pihak
+ketiga (opsi ambil mandiri atau antar lokal), dan tanpa registrasi dasbor yang
+rumit.
+
+--- PAGE 16 bounds=(0.0, 0.0, 612.0, 792.0) ---
+
+
+--- PAGE 17 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Tugas IKK — Value Proposition Canvas (VPC) & Business Model Canvas (BMC)
+Kelompok: Dekat.in
+Anggota:
+1) Hafidz Rizqullah Prasetya 24/535493/SV/24243
+2) Pralambang Bhayangkara Yhudanto 24/536223/SV/24414
+3) Alfiz Desta Ariant Permana 24/543220/SV/25173
+4) Danny Setiawan 24/541304/SV/24894
+1. Value Proposition Canvas (VPC)
+1.1. Customer Profile (Target: Pelaku UMKM Mikro & Penjual Rumahan)
+Customer Jobs:
+-
+Memasarkan produk jualan harian (makanan siap saji, frozen food, snack box, kerajinan
+tangan).
+-
+Menjangkau pembeli yang tinggal di sekitar lingkungan tempat tinggal/kelurahan.
+-
+Menerima pesanan dan berkomunikasi langsung dengan pembeli.
+Pains (Titik Nyeri):
+-
+Postingan jualan di media sosial sepi karena kalah jangkauan algoritma.
+-
+Sering batal transaksi saat pembeli mengetahui ongkos kirim kurir instan terlalu mahal.
+-
+Potongan komisi platform pesan-antar makanan (20-30%) memberatkan usaha skala
+rumahan.
+-
+Dasbor marketplace terlalu rumit dioperasikan lewat smartphone.
+Gains (Manfaat yang Diharapkan):
+-
+Produk langsung terlihat oleh calon pembeli di lingkungan terdekat (<3-5 KM).
+-
+Margin keuntungan 100% utuh tanpa potongan komisi aplikasi.
+-
+Fleksibilitas metode pengiriman (bisa diambil sendiri oleh pembeli atau diantar sore
+hari).
+-
+Cara mengunggah katalog jualan yang instan dan praktis dari ponsel.
+
+--- PAGE 18 bounds=(0.0, 0.0, 612.0, 792.0) ---
+1.2. Value Map (Platform Etalase Hyperlocal)
+Products & Services:
+-
+Direktori web/aplikasi ringan katalog UMKM berbasis deteksi radius lokasi pembeli.
+-
+Tombol 1-Click "Pesan via WhatsApp" dengan format pemesanan otomatis.
+-
+Formulir unggah produk kilat ramah smartphone (tanpa sistem registrasi rumit).
+Pain Relievers:
+-
+Mengeliminasi beban biaya ongkir kurir mahal lewat filter radius terdekat & opsi ambil
+di tempat (self-pickup).
+-
+Mengeliminasi potongan biaya transaksi platform (0% komisi transaksi).
+-
+Menghilangkan friksi teknis penggunaan aplikasi POS/marketplace yang rumit.
+Gain Creators:
+-
+Meningkatkan keterlihatan produk jualan rumahan di tingkat RT, RW, dan kelurahan.
+-
+Menjaga arus kas harian pedagang langsung masuk ke rekening pribadi/tunai tanpa
+tertahan sistem escrow aplikasi.
+2. Value Proposition Statement
+"Platform etalase digital hyperlocal yang membantu penjual rumahan ditemukan oleh tetangga
+dan pembeli terdekat dalam radius 5 KM, serta bertransaksi langsung via WhatsApp tanpa
+potongan biaya komisi dan bebas dari mahalnya ongkos kirim."
+3. Market Sizing (Kalkulasi Pasar: TAM, SAM, SOM)
+Wilayah Fokus: Kabupaten Sleman & Kota Yogyakarta (Kawasan Kampus dan Pemukiman
+Padat)
+TAM (Total Addressable Market):
+-
+Estimasi ~340.000 unit UMKM mikro dan informal di Daerah Istimewa Yogyakarta
+-
+-
+(Data BPS DIY).
+SAM (Serviceable Available Market):
+Estimasi ~68.000 pelaku usaha kuliner dan produk rumahan di wilayah aglomerasi
+perkotaan Sleman dan Kota Yogyakarta yang aktif menggunakan smartphone dan
+WhatsApp untuk berjualan.
+
+--- PAGE 19 bounds=(0.0, 0.0, 612.0, 792.0) ---
+SOM (Serviceable Obtainable Market - Target Tahap Awal 1 Tahun):
+-
+Menargetkan 500 - 1.000 penjual rumahan di 3 kecamatan padat mahasiswa/kos (Depok,
+Mlati, dan Ngaglik, Sleman) dengan estimasi 15.000 pengguna aktif pembeli lokal di
+tahun pertama peluncuran.
+4. Business Model Canvas (BMC) 9 Blok
+1. Customer Segments:
+-
+Penjual: Ibu rumah tangga, mahasiswa, dan pelaku UMKM mikro makanan/kerajinan
+rumahan yang berjualan mandiri.
+-
+Pembeli: Mahasiswa kos, pekerja WFH, dan warga perumahan pencari produk lokal
+segar terdekat tanpa beban biaya aplikasi.
+2. Value Propositions:
+-
+sekitar.
+Hyperlocal Discovery: Penemuan produk berbasis radius mikro (<5 KM) di lingkungan
+-
+0% Commission Fee: Bebas potongan komisi transaksi (100% margin keuntungan utuh
+-
+-
+milik pedagang).
+Direct WhatsApp Ordering: Pemesanan instan terhubung ke WhatsApp seller dengan
+format pesan otomatis.
+Solusi Ongkir Murah/Nol: Opsi ambil mandiri (self-pickup) atau antar lokal oleh
+pedagang.
+3. Channels:
+-
+Web responsif & Progressive Web App (PWA) yang cepat dan ringan dibuka di semua
+-
+-
+browser ponsel.
+Grup WhatsApp & Telegram warga RT/RW, kelurahan, dan paguyuban kos/mahasiswa.
+Komunitas UMKM lokal dan promosi organik media sosial (Instagram, TikTok,
+Threads).
+4. Customer Relationships:
+-
+Pendampingan langsung via chat WhatsApp Komunitas Penjual.
+-
+Panduan praktis fotografi produk ponsel dan pembuatan katalog sederhana.
+-
+Sistem ulasan dan testimoni berbasis komunitas warga sekitar yang terpercaya.
+
+--- PAGE 20 bounds=(0.0, 0.0, 612.0, 792.0) ---
+5. Revenue Streams:
+-
+Freemium Listing: Akses etalase katalog dasar gratis untuk seluruh UMKM mikro.
+-
+Featured Listing (Top Badge): Biaya iklan terjangkau (misal Rp10.000/minggu) agar
+produk tampil di baris teratas etalase radius.
+-
+Layanan Promosi & Branding Tambahan untuk mitra usaha lokal.
+6. Key Resources:
+-
+Platform direktori web hyperlocal dan server basis data terkelola.
+-
+Basis data profil pedagang dan katalog produk lokal yang terverifikasi.
+-
+Tim pengembang sistem perangkat lunak dan koordinator relasi komunitas lokal.
+7. Key Activities:
+-
+Pengembangan, pengujian fitur, dan pemeliharaan platform digital.
+-
+Kurasi, verifikasi keaslian, dan pembaruan data produk UMKM lokal.
+-
+Sosialisasi langsung ke sentra UMKM dan komunitas perumahan/kampus.
+-
+Penanganan umpan balik dan bantuan teknis bagi penjual dan pembeli.
+8. Key Partnerships:
+-
+Pengurus RT/RW, Dukuh, dan asosiasi pengelola kos/perumahan.
+-
+Komunitas UMKM lokal dan Dinas Koperasi & UKM setempat.
+-
+Jaringan kurir lingkungan mandiri / jasa antar lokal.
+9. Cost Structure:
+-
+Biaya sewa server hosting cloud, database, dan pemeliharaan domain.
+-
+Biaya operasional promosi lokal (materi edukasi & kampanye komunitas).
+-
+Biaya operasional pengembangan dan pemeliharaan perangkat lunak.
+5. Hubungan Antarhasil
+-
+Hasil Customer Discovery & Validasi membuktikan pedagang mikro tidak membutuhkan
+dasbor inventaris rumit, melainkan membutuhkan etalase lokal yang bebas komisi dan
+bebas ongkir. Temuan ini menjadi fondasi langsung pada sisi Pain Relievers dan Gain
+Creators dalam VPC.
+-
+VPC menghasilkan Value Proposition tunggal yang menekankan pada direct chat
+WhatsApp dan bebas potongan biaya.
+
+--- PAGE 21 bounds=(0.0, 0.0, 612.0, 792.0) ---
+-
+-
+Penentuan target geografis (Sleman & Kota Yogyakarta) menjadi landasan kuantitatif
+penentuan TAM, SAM, dan SOM.
+Keseluruhan proposisi nilai, saluran komunitas, dan segmen pelanggan terintegrasi secara
+koheren ke dalam 9 blok BMC sebagai cetak biru model bisnis berkelanjutan.
+6. Kesimpulan
+Validasi lapangan dan pemetaan VPC/BMC memperjelas arah startup Kelompok Dekat.in: bukan
+membangun marketplace raksasa penyaing Shopee/GoFood, melainkan instrumen penemuan
+lokal (discovery tool) yang memberdayakan ekonomi tetangga secara efisien dan berkelanjutan.
+
+--- PAGE 22 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Tugas IKK — Prioritas Fitur & Perumusan Minimum Viable Product (MVP)
+Kelompok: Dekat.in
+Anggota:
+1) Hafidz Rizqullah Prasetya 24/535493/SV/24243
+2) Pralambang Bhayangkara Yhudanto 24/536223/SV/24414
+3) Alfiz Desta Ariant Permana 24/543220/SV/25173
+4) Danny Setiawan 24/541304/SV/24894
+1. Konteks Masalah & Solusi
+Berdasarkan hasil wawancara lapangan (Customer Discovery) pada 10 responden dan
+pemetaan Value Proposition Canvas (VPC):
+●
+Masalah Inti: Pelaku UMKM mikro dan penjual rumahan (frozen food, katering harian,
+kue basah, buket) kesulitan menjangkau calon pembeli di sekitarnya (<3–5 KM). Di
+media sosial jangkauan organiknya tenggelam oleh algoritma, sedangkan di aplikasi
+pesan-antar makanan konvensional margin keuntungannya tergerus potongan komisi
+(20%–30%) dan pembeli sering membatalkan transaksi karena tingginya biaya ongkos
+kirim kurir instan.
+●
+Solusi Terpilih: Platform etalase digital hyperlocal berbasis radius mikro dengan
+pemesanan langsung terhubung ke WhatsApp (Direct-to-WhatsApp), mempertahankan
+margin keuntungan utuh 100% (0% komisi) dan membebaskan pembeli dari beban biaya
+ongkir kurir pihak ketiga melalui opsi Self-Pickup atau antar langsung oleh pedagang.
+2. Usulan Nama Produk
+Dekat.in, Menggunakan bahasa Indonesia sehari-hari yang sangat komunikatif dan
+santai. Secara instan menyampaikan nilai utama platform: jarak fisik yang sangat dekat
+(<3–5 KM) dan kemudahan transaksi antar-warga sekitar.
+3. Inventarisasi 10 Kandidat Fitur Produk
+Berikut 10 fitur fungsional yang dikumpulkan dari hasil ideasi dan sintesis kebutuhan
+pengguna:
+
+--- PAGE 23 bounds=(0.0, 0.0, 612.0, 792.0) ---
+1. Pendeteksi Lokasi Otomatis & Filter Radius Mikro (<3–5 K M):
+Mendeteksi lokasi pembeli melalui GPS perangkat atau input kelurahan manual untuk
+menyaring produk yang hanya berada dalam radius terdekat.
+2. Katalog Produk Sederhana (Foto, Nama, Harga, Deskripsi Singkat):
+Halaman daftar etalase dan kartu detail produk yang menampilkan foto
+makanan/barang, harga yang jelas, dan profil ringkas penjual.
+3. Tombol 1-Click Direct-to-WhatsApp dengan Template Pesan Otomatis:
+Tombol pemesanan langsung yang membuka aplikasi WhatsApp penjual dengan format
+teks pesanan yang terisi otomatis (nama produk, varian, jumlah, dan pilihan
+ambil/antar).
+4. Formulir Unggah Produk Kilat Ramah Ponsel (Tanpa Dasbor Rumit):
+Formulir web sederhana bagi penjual untuk memasukkan produk hanya dengan
+mengunggah foto, mengetik nama makanan, harga, dan nomor WhatsApp tanpa perlu
+membuat akun dasbor toko yang kompleks.
+5. Penanda Opsi Pengambilan: Self-Pickup (Ambil Sendiri) & Antar Mandiri:
+Label penanda yang jelas pada setiap produk mengenai metode pemenuhan pesanan:
+apakah pembeli bisa mengambil sendiri ke lokasi penjual atau diantar langsung oleh
+penjual.
+6. Gerbang Pembayaran Terintegrasi (In-App Payment Gateway / QRIS / Rekening
+Bersama):
+Sistem pembayaran otomatis di dalam aplikasi dengan penampungan dana (escrow)
+sebelum diteruskan ke rekening penjual.
+7. Peta Navigasi Interaktif (Interactive Map Pinpoint):
+Tampilan peta digital (seperti Google Maps / OpenStreetMap) yang dapat digeser dan
+diperbesar untuk melihat sebaran titik lokasi penjual secara visual.
+8. Sistem Ulasan dan Penilaian Bintang (Review & Star Rating):
+Fasilitas bagi pembeli untuk memberikan ulasan tertulis, foto ulasan, dan rating bintang
+1–5 pada profil toko penjual.
+9. Fitur Promosi Berbayar (Fea tured Listing / Top Badge):
+Slot iklan berbayar terjangkau (misal Rp10.000/minggu) agar produk penjual tertentu
+disematkan pada baris paling atas etalase radius.
+
+--- PAGE 24 bounds=(0.0, 0.0, 612.0, 792.0) ---
+10. Pelacakan Status Pesanan Real-Time (Live Order Tracking):
+Sistem pemantauan status pesanan secara bertahap (Diterima, Sedang
+Dimasak/Disiapkan, Siap Diambil/Diantar) dengan notifikasi pembaruan langsung.
+4. Evaluasi & Uji Eliminasi Fitur (Metode Litmus Test)
+No Nama Fitur
+Pertanyaan Uji:
+Tanpa fitur ini,
+apakah masalah
+utama pengguna
+masih selesai?
+Status Klasifikasi Rasionalisasi
+& Keputusan
+1 Pendeteksi
+Lokasi & Filter
+Radius Mikro
+(<3–5 K
+M)
+TIDAK FITUR INTI
+(MVP)
+Jika filter
+radius
+dihilangkan,
+etalase akan
+menampilkan
+produk acak
+secara nasional
+persis seperti
+media sosial.
+Pembeli tidak
+akan
+bertransaksi
+karena
+terbentur
+ongkos kirim.
+2 Katalog Produk
+Sederhana
+TIDAK FITUR INTI
+(MVP)
+Tanpa foto,
+nama, dan
+harga
+produk, calon
+pembeli tidak
+memiliki
+informasi dasar
+untuk
+mengambil
+keputusan
+membeli.
+Proses disc
+overy gagal
+total.
+
+--- PAGE 25 bounds=(0.0, 0.0, 612.0, 792.0) ---
+3 Tombol Direct-
+to-WhatsApp
+(1-Click)
+4 Formulir
+Unggah Produk
+Cepat (Mobile)
+5 Penanda Opsi
+Self-Pickup /
+Antar Mandiri
+TIDAK TIDAK MASIH BISA FITUR INTI
+(MVP)
+FITUR INTI
+(MVP)
+FITUR INTI
+(MVP)
+Tanpa integrasi
+chat langsung,
+pembeli tidak
+punya saluran
+pemesanan,
+dan platform
+gagal
+menyediakan
+transaksi 0%
+komisi yang
+menjadi nilai
+tawar
+utama.
+Penjual mikro
+berjualan
+menggunakan
+smartphone.
+Jika
+proses unggah
+produk rumit
+dan
+membutuhkan
+dasbor
+komputer,
+platform tidak
+akan
+memiliki
+pasokan data
+katalog
+(c
+old start
+failure).
+Batalnya
+pesanan
+makanan
+skala kecil
+mayoritas
+disebabkan
+mahalnya
+ongkir
+kurir pihak
+ketiga.
+Kejelasan opsi
+ambil sendiri
+
+--- PAGE 26 bounds=(0.0, 0.0, 612.0, 792.0) ---
+6 In-App Payment
+Gateway
+(QRIS/Escrow)
+7 Peta Navigasi
+Interaktif
+MASIH BISA
+MASIH BISA
+FITUR
+TAMBAHAN
+(Dapat
+Ditunda)
+FITUR
+TAMBAHAN
+(Dapat
+Ditunda)
+atau antar
+langsung
+adalah solusi
+mutlak
+untuk masalah
+ini.
+Pembeli dan
+penjual terbiasa
+bertransaksi via
+transfer bank
+langsung,
+QRIS statis
+milik
+pedagang via
+chat WA, atau
+bayar
+tunai/COD saat
+pesanan
+diambil.
+Menambahkan
+payment
+gateway justru
+memicu beban
+biaya
+MDR/biaya
+transaksi.
+Pengguna
+cukup melihat
+daftar
+kartu produk (c
+ard list) yang
+diurutkan
+berdasarkan
+jarak
+terdekat (misal:
+"0.5 K
+M dari
+Anda"). Peta
+interaktif
+memperberat
+beban muat
+data
+dan kuota
+internet
+
+--- PAGE 27 bounds=(0.0, 0.0, 612.0, 792.0) ---
+8 Sistem Ulasan
+& Rating
+Bintang
+9 Featured
+Listing
+(Promosi
+Berbayar)
+10 Pelacakan
+Pesanan Real-
+Time MASIH BISA
+MASIH BISA
+MASIH BISA
+FITUR
+TAMBAHAN
+(Dapat
+Ditunda)
+FITUR
+TAMBAHAN
+(Dapat
+Ditunda)
+FITUR
+TAMBAHAN
+(Dapat
+Ditunda)
+pengguna.
+Pada tahap
+awal di
+lingkungan
+komunitas/peru
+mahan,
+kepercayaan
+terbangun
+secara
+alami dari
+kedekatan
+geografis
+dan obrolan
+personal di
+WhatsApp.
+Jumlah ulasan
+di
+awal juga
+masih terlalu
+sedikit
+sehingga belum
+representatif.
+Fitur ini adalah
+strategi
+monetisasi
+lanjutan pada
+model
+bisnis (BMC),
+bukan
+kebutuhan
+f
+ungsional
+esensial agar
+pembeli dapat
+menemukan
+jualan tetangga
+saat ini.
+Konfirmasi
+status pesanan
+("Pesanan suda
+h siap ya kak,
+silakan
+diambil") dapat
+
+--- PAGE 28 bounds=(0.0, 0.0, 612.0, 792.0) ---
+dikomunikasik
+an secara
+langsung dan
+fleksibel
+melalui
+chat WhatsApp
+pedagang.
+5. Pemetaan Prioritas Fitur: Kerangka Kerja MoSCoW
+Untuk memperjelas batasan implementasi dan mencegah pemekaran cakupan (scope
+creep), seluruh fitur fungsional dipetakan ke dalam 4 kuadran MoSCoW (Must Have,
+Should Have, Could Have, Won’t Have)
+No
+Kuadran
+Prioritas
+Definisi & Kriteria
+Keputusan
+Fitur yang Masuk Alasan Penempatan
+1
+MUST
+HA VE (Wajib
+ada di MVP)
+Fitur vital yang
+menjadi syarat mutlak
+produk berfungsi dan
+bernilai. Tanpa fitur
+ini, produk tidak bisa
+diluncurkan
+(non-negotiable).
+1. Deteksi Lokasi & Filter
+Radius Mikro (<3-5 KM),
+2. Katalog Produk
+Sederhana, 3. Tombol
+Direct-to-WhatsApp
+(1-Click), 4. Formulir
+Unggah Cepat via HP, 5.
+Label Opsi Ambil Sendiri
+/ Antar Lokal
+Membentuk loop
+penemuan (discovery)
+dan transaksi dasar.
+0% komisi tanpa
+ongkir mahal.
+2
+SHOULD
+HA VE
+(Sangat
+Penting, Fase
+2)
+Fitur dengan nilai
+tambah tinggi yang
+tidak menggugurkan
+peluncuran jika
+ditidakkan, namun
+sangat penting untuk
+kenyamanan setelah
+rilis awal.
+1. Kolom Pencarian Kata
+Kunci (Search Bar) &
+Filter Kategori (Makanan,
+Minuman, Kerajinan), 2.
+Tautan Titik Penjemputan
+ke Google Maps, 3.Tautan
+statis buka maps, 4.
+Indikator Status Toko
+(Buka / Tutup)
+Membantu pembeli
+mencari barang
+spesifik dan navigasi
+ke rumah penjual
+tanpa perlu
+membangun peta
+interaktif kompleks di
+awal.
+
+--- PAGE 29 bounds=(0.0, 0.0, 612.0, 792.0) ---
+3
+COULD
+HA VE (Bisa
+Dibuat jika
+Ada
+Waktu/Sumbe
+r Daya, Fase
+3)
+Fitur yang diinginkan
+pengguna namun
+berdampak rendah
+pada keberhasilan
+awal. Hanya
+dikerjakan jika Must
+dan Should telah
+tervalidasi stabil.
+1. Sistem Ulasan &
+Testimoni Warung (Rating
+bintang & komentar), 2.
+Badge Profil Penjual
+Terverifikasi Komunitas /
+RT/RW, 3. Fitur Promosi
+Berbayar Ringan
+(Featured Listing
+Rp10.000/minggu), 4.
+Tampilan Peta Interaktif
+(Interactive Map View).
+Baru relevan ketika
+jumlah pengguna dan
+transaksi sudah besar
+serta mulai tercipta
+persaingan visibilitas
+antar-penjual.
+4
+WON'T
+HA VE (This
+Time) (Tidak
+dibuat saat ini
+/ Dieliminasi)
+Fitur yang secara sadar
+disepakati TIDAK
+dibuat pada rilis
+perdana karena
+menambah
+kompleksitas ekstrem,
+merusak proposisi
+nilai, atau di luar
+domain solusi.
+1. In-App Payment
+Gateway & Sistem
+Escrow, 2. Pelacakan
+Kurir Real-Time (Live
+GPS Courier Tracking), 3.
+Keranjang Belanja
+Multi-Penjual
+(Multi-Merchant Cart),
+Payment gateway
+mengenakan potongan
+MDR (bertentangan
+dengan nilai "0%
+komisi") dan sistem
+escrow menahan uang
+kas harian pedagang
+kecil. Pelacakan kurir
+tidak relevan karena
+transaksi diserahkan
+langsung pada
+pedagang/pembeli.
+6. Spesifikasi Paket Minimum Viable Product (MVP)
+Alur Pengguna pada MVP (MVP User Flow):
+1. Sisi Penjual (Seller):
+-
+Penjual membuka platform web melalui peramban ponsel.
+-
+Mengisi formulir singkat: nama usaha, foto produk, nama produk, harga,
+nomor WhatsApp, dan pilihan metode pemenuhan (Bisa Ambil di Tempat
+/ Bisa Diantar Penjual).
+-
+Produk langsung tayang di katalog lokal tanpa verifikasi rumit.
+2. Sisi Pembeli (Buyer):
+-
+Pembeli membuka platform, mengizinkan akses lokasi (atau memilih area
+kelurahan terdekat).
+
+--- PAGE 30 bounds=(0.0, 0.0, 612.0, 792.0) ---
+-
+-
+-
+Melihat etalase makanan dan produk rumahan di sekitarnya dalam radius
+<3-5 KM yang diurutkan dari jarak terdekat.
+Memilih produk dan melihat opsi pengambilan (Self-Pickup atau Antar
+Mandiri).
+Menekan tombol “Pesan via WhatsApp”, yang otomatis membuka
+aplikasi WhatsApp tanpa potongan komisi perantara.
+7. Rencana Pengembangan Pasca-MVP (Roadmap)
+Fitur-fitur tambahan yang ditunda akan diimplementasikan secara bertahap setelah MVP
+berhasil memvalidasi volume transaksi lokal dan adopsi pengguna:
+-
+Fase 2 (Validasi Komunitas & Kenyamanan): Penambahan pencarian kata kunci
+(search bar), kategori makanan halal/vegetarian, serta integrasi titik Google Maps
+statis untuk rute penjemputan barang (Self-pickup).
+-
+Fase 3 (Kepercayaan & Reputasi): Sistem verifikasi pedagang warga lokal via
+pengurus RT/RW atau paguyuban, serta ulasan berbasis testimoni warga sekitar.
+-
+Fase 4 (Monetisasi & Skalabilitas): Fitur Featred Listing berbayar terjangkau
+untuk seller yang ingin menonjolkan produknya di baris teratas etalase wilayah.
+
+--- PAGE 31 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Tugas IKK — Revenue Model, BEP, Cash Flow, CAC & LTV
+Kelompok: Dekat.in
+Anggota:
+1) Hafidz Rizqullah Prasetya 24/535493/SV/24243
+2) Pralambang Bhayangkara Yhudanto 24/536223/SV/24414
+3) Alfiz Desta Ariant Permana 24/543220/SV/25173
+4) Danny Setiawan 24/541304/SV/24894
+1. Revenue Model & Pricing
+Dekat.in memakai model freemium: penjual mengunggah produk dan menerima pesanan
+lewat WhatsApp secara gratis dan tanpa komisi, sedangkan pendapatan berasal dari penjual
+yang membayar agar produknya tampil di baris teratas etalase radius.
+Sumber pendapatan dan harga
+Sumber
+pendapatan Cara kerja Harga Status dalam
+proyeksi
+Featured listing
+(utama)
+Produk penjual tampil di
+baris paling atas etalase
+radius selama periode yang
+dibeli
+Rp10.000 per
+minggu
+Dimodelkan mulai
+bulan ke-4
+Listing dasar Unggah produk, label ambil
+sendiri/antar, tombol pesan
+via WhatsApp
+Gratis, tanpa
+komisi
+Gratis (menarik
+pasokan)
+Potensi
+lanjutan (badge
+terverifikasi,
+iklan lokal)
+Belum dirancang rinci Belum
+ditetapkan
+Tidak dimodelkan
+Mekanisme pembayaran
+●
+perusahaan.
+Pembayaran dilakukan di muka (prabayar) lewat transfer bank atau QRIS statis milik
+
+--- PAGE 32 bounds=(0.0, 0.0, 612.0, 792.0) ---
+●
+Penjual mengirim bukti pembayaran ke WhatsApp admin, lalu admin mengaktifkan label
+unggulan pada produknya selama periode yang dibeli.
+●
+Pembayaran pesanan antara pembeli dan penjual tetap terjadi langsung di luar platform.
+Dekat.in tidak menahan uang transaksi dan tidak menanggung biaya gateway atas
+transaksi pembeli.
+●
+Setelah volume cukup, pembayaran diganti QRIS dinamis agar aktivasi berjalan otomatis
+(Fase 4 pada roadmap).
+Strategi harga dan alasannya
+●
+Tarif tetap Rp10.000 per minggu, bukan persentase penjualan. Penjual nasi box Rp25.000
+yang memakai aplikasi pesan-antar dengan komisi 20% membayar Rp5.000 per pesanan.
+Tarif Rp10.000 setara dua pesanan dan tidak naik ketika pesanan bertambah.
+●
+Harga rendah untuk penetrasi. Penjual rumahan bermodal kecil sensitif terhadap harga,
+sehingga harga terjangkau menurunkan hambatan untuk mencoba.
+●
+Gratis untuk listing dasar. Listing gratis menjaga pasokan produk dan menarik pembeli.
+Yang dijual hanya visibilitas, sejalan dengan nilai 0% komisi.
+●
+Satuan mingguan. Penjual bisa membayar hanya pada minggu ramai, misalnya akhir
+pekan atau musim wisuda, tanpa langganan panjang.
+Asumsi
+●
+Monetisasi dimulai pada bulan ke-4, setelah katalog terisi dan komunitas awal terbentuk.
+●
+Rata-rata penjual berbayar membeli 3 minggu per bulan, sehingga pendapatan rata-rata
+per penjual berbayar (ARPU) = 3 × Rp10.000 = Rp30.000 per bulan.
+●
+Pendapatan hanya berasal dari featured listing. Sumber lain tidak dimasukkan ke
+proyeksi.
+2. BEP (Break-Even Point)
+BEP dihitung per bulan dengan satuan penjual berbayar, karena pembeli tidak membayar.
+Biaya tetap per bulan
+Komponen biaya tetap Rp per bulan
+Hosting, server, dan domain 250.000
+
+--- PAGE 33 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Alat kerja (desain, analitik, email) 100.000
+Operasional komunitas dan onboarding penjual 400.000
+Administrasi, akuntansi, dan legal bulanan 150.000
+Total biaya tetap 900.000
+Biaya satu kali berupa pendirian PT dan legalitas sebesar Rp5.000.000 (bulan ke-2) tidak
+masuk biaya tetap bulanan, tetapi dihitung pada arus kas. Tim founder tidak menerima gaji
+pada 12 bulan pertama.
+Biaya variabel per penjual berbayar per bulan
+Komponen biaya variabel Rp per penjual berbayar
+Biaya pembayaran QRIS (0,7% × Rp30.000) 210
+Penyimpanan dan transfer data foto 1.500
+Dukungan dan verifikasi pembayaran 3.000
+Jumlah 4.710
+Dipakai dalam perhitungan (dibulatkan) 5.000
+Rumus dan perhitungan
+●
+Margin kontribusi per penjual = Harga (ARPU) − Biaya variabel = Rp30.000 − Rp5.000
+●
+●
+●
+●
+= Rp25.000.
+Rasio margin kontribusi = Rp25.000 ÷ Rp30.000 = 83,33%.
+BEP (unit) = Biaya tetap ÷ Margin kontribusi = Rp900.000 ÷ Rp25.000 = 36 penjual
+berbayar per bulan.
+BEP (rupiah) = Biaya tetap ÷ Rasio margin kontribusi = Rp900.000 ÷ 0,8333 =
+Rp1.080.000 pendapatan per bulan (= 36 × Rp30.000).
+Dengan konversi 10% dari penjual aktif ke penjual berbayar, BEP memerlukan 36 ÷ 10%
+= 360 penjual aktif.
+
+--- PAGE 34 bounds=(0.0, 0.0, 612.0, 792.0) ---
+●
+Dalam satuan paket, 36 penjual × 3 minggu = 108 paket featured listing per bulan.
+Pembuktian BEP
+Penjual
+berbayar
+Pendapatan
+(Rp)
+Biaya variabel
+(Rp)
+Biaya tetap
+(Rp)
+Laba
+operasional
+(Rp)
+30 900.000 150.000 900.000 (150.000)
+36 1.080.000 180.000 900.000 0
+40 1.200.000 200.000 900.000 100.000
+Pada proyeksi 12 bulan (bagian 3), jumlah penjual berbayar pertama kali melewati 36
+pada bulan ke-8 (41 penjual), sehingga BEP operasional (margin kontribusi menutup biaya
+tetap) tercapai pada bulan ke-8. Arus kas bersih baru positif pada bulan ke-12 karena biaya
+akuisisi penjual baru masih besar.
+3. Cash Flow, Burn Rate & Runway
+Asumsi proyeksi
+●
+Modal awal Rp15.000.000 dari founder (4 × Rp3.750.000), tersedia di kas pada awal
+bulan ke-1.
+●
+●
+●
+●
+●
+Penjual aktif tumbuh dari 20 (bulan 1) menjadi 845 (bulan 12), yaitu tambahan 20 sampai
+125 penjual baru per bulan lewat pendekatan komunitas RT/RW dan berbagi status
+WhatsApp.
+Konversi ke penjual berbayar: 0% pada bulan 1–3, 4% pada bulan 4, 6% pada bulan 5,
+8% pada bulan 6, lalu 10% pada bulan 7–12.
+ARPU Rp30.000, biaya variabel Rp5.000 per penjual berbayar, biaya tetap Rp900.000
+per bulan, dan biaya satu kali Rp5.000.000 pada bulan ke-2.
+Biaya akuisisi Rp8.000 per penjual baru (cetak materi, kuota, dan transport onboarding),
+dibayar pada bulan penjual bergabung.
+Jumlah penjual berbayar dibulatkan ke bilangan bulat terdekat. Nilai pada tabel dalam
+ribu rupiah, angka dalam kurung bernilai negatif.
+
+--- PAGE 35 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Proyeksi arus kas 12 bulan (dalam ribu rupiah)
+Bl
+n
+Penju
+al
+aktif
+Penju
+al
+berba
+yar
+Pendap
+atan
+Biaya
+variab
+el
+Biaya
+akuisi
+si
+Biaya
+tetap
+dan
+sekali
+Arus kas
+bersih
+Saldo kas
+akhir
+1 20 0 0 0 160 900 (1.060) 13.940
+2 45 0 0 0 200 5.900 (6.100) 7.840
+3 80 0 0 0 280 900 (1.180) 6.660
+4 125 5 150 25 360 900 (1.135) 5.525
+5 180 11 330 55 440 900 (1.065) 4.460
+6 245 20 600 100 520 900 (920) 3.540
+7 320 32 960 160 600 900 (700) 2.840
+8 405 41 1.230 205 680 900 (555) 2.285
+9 500 50 1.500 250 760 900 (410) 1.875
+10 605 61 1.830 305 840 900 (215) 1.660
+11 720 72 2.160 360 920 900 (20) 1.640
+12 845 85 2.550 425 1.000 900 225 1.865
+Tot
+al
+11.310 1.885 6.760 15.800 (13.135) 1.865
+Rumus
+●
+●
+●
+●
+●
+Pendapatan = Penjual berbayar × ARPU.
+Arus kas bersih = Pendapatan − Biaya variabel − Biaya akuisisi − Biaya tetap dan biaya
+satu kali.
+Saldo akhir = Saldo awal + Arus kas bersih.
+Burn rate = Arus kas keluar bersih per bulan (arus kas bersih yang bernilai negatif).
+Runway (bulan) = Saldo kas ÷ Burn rate.
+
+--- PAGE 36 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Analisis kondisi arus kas
+●
+Total 12 bulan. Pendapatan Rp11.310.000 dan total pengeluaran Rp24.445.000 (biaya
+variabel Rp1.885.000, akuisisi Rp6.760.000, tetap dan satu kali Rp15.800.000). Arus kas
+bersih negatif Rp13.135.000 dan saldo akhir Rp1.865.000.
+●
+Burn rate. Pada bulan 1–3, burn operasional rata-rata sekitar Rp1.113.333 per bulan
+(tanpa biaya PT). Burn bulan ke-2 mencapai Rp6.100.000 karena biaya PT. Burn turun
+setiap bulan seiring pendapatan, menjadi Rp20.000 pada bulan 11, dan arus kas positif
+Rp225.000 pada bulan 12.
+●
+Runway awal. Tanpa pendapatan sama sekali, (Rp15.000.000 − Rp5.000.000) ÷
+Rp1.113.333 ≈ 9 bulan.
+●
+Saldo kas terendah. Rp1.640.000 pada bulan ke-11, atau kurang dari dua bulan biaya
+tetap. Kas tidak habis pada skenario dasar, tetapi bantalannya tipis.
+●
+Skenario konservatif. Jika konversi hanya separuh dari asumsi (5% pada kondisi stabil),
+kas menjadi negatif pada bulan ke-9 dan berakhir Rp2.885.000 di bawah nol pada bulan
+12, sehingga modal tambahan diperlukan.
+Burn rate dan runway pada bulan terpilih
+Bulan Saldo kas akhir (Rp) Burn rate bulan itu
+(Rp) Runway (bulan)
+3 6.660.000 1.180.000 5,6
+6 3.540.000 920.000 3,8
+9 1.875.000 410.000 4,6
+10 1.660.000 215.000 7,7
+12 1.865.000 Surplus 225.000 Tidak berlaku (arus kas
+positif)
+4. CAC, LTV & Rasio LTV
+Satuan pelanggan adalah penjual berbayar. Perhitungan memakai asumsi bagian
+sebelumnya, ditambah asumsi berikut.
+
+--- PAGE 37 bounds=(0.0, 0.0, 612.0, 792.0) ---
+●
+Tingkat churn penjual berbayar 12% per bulan, sehingga rata-rata masa berlangganan = 1
+÷ 0,12 = 8,33 bulan.
+●
+Tingkat konversi penjual aktif ke penjual berbayar 10%.
+●
+Biaya akuisisi Rp8.000 per penjual aktif baru.
+Rumus dan perhitungan
+Metrik Rumus Perhitungan Hasil
+CAC Biaya akuisisi per penjual
+baru ÷ Tingkat konversi
+Rp8.000 ÷ 10% Rp80.000
+Masa
+berlangganan
+1 ÷ Churn bulanan 1 ÷ 0,12 8,33 bulan
+LTV Margin kontribusi per bulan
+× Masa berlangganan
+Rp25.000 × 8,33 Rp208.333
+Rasio
+LTV:CAC
+LTV ÷ CAC 208.333 ÷ 80.000 2,60 : 1
+Payback
+CAC
+CAC ÷ Margin kontribusi
+bulanan
+80.000 ÷ 25.000 3,2 bulan
+Interpretasi rasio LTV:CAC
+●
+Rasio 2,60 : 1 masih di bawah acuan umum 3 : 1 (LTV sebaiknya minimal tiga kali
+CAC), sehingga akuisisi belum sehat. Namun rasio ini di atas 1, jadi setiap rupiah
+akuisisi masih menghasilkan nilai lebih besar daripada biayanya.
+●
+Payback CAC 3,2 bulan jauh lebih pendek daripada masa berlangganan 8,33 bulan,
+sehingga biaya akuisisi kembali cepat. Masalah utamanya adalah nilai total per penjual
+yang kecil karena ARPU rendah.
+●
+Rasio sangat sensitif terhadap konversi dan churn, seperti pada tabel berikut.
+Skenario CAC LTV Rasio
+LTV:CAC
+
+--- PAGE 38 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Dasar (konversi 10%, churn 12%) Rp80.000 Rp208.333 2,6
+Retensi membaik (churn 8%) Rp80.000 Rp312.500 3,9
+Konversi membaik (15%) Rp53.333 Rp208.333 3,9
+Retensi dan konversi membaik Rp53.333 Rp312.500 5,9
+Konversi turun (5%) Rp160.000 Rp208.333 1,3
+5. Kesimpulan & Rekomendasi
+Evaluasi keberlanjutan finansial
+●
+Unit economics layak. Margin kontribusi 83,33% dan BEP hanya 36 penjual berbayar per
+bulan. BEP operasional tercapai pada bulan ke-8 dan arus kas bulanan positif pada bulan
+ke-12.
+●
+Modal rapuh. Modal Rp15.000.000 hampir habis: saldo terendah Rp1.640.000 pada bulan
+ke-11. Jika konversi separuh dari asumsi, kas negatif mulai bulan ke-9.
+●
+Nilai pelanggan belum cukup tinggi. Rasio LTV:CAC 2,60 masih di bawah 3 karena
+ARPU kecil (Rp30.000) dan churn 12%.
+●
+Angka masih asumsi. Konversi 10% dan churn 12% belum divalidasi dengan data
+lapangan, sehingga hasil ini merupakan simulasi, bukan prediksi.
+Strategi perbaikan
+●
+Naikkan retensi dan nilai per penjual lewat paket prabayar. Tawarkan paket 4 minggu
+seharga Rp35.000 (hemat Rp5.000 dibanding 4 × Rp10.000) selain paket mingguan. Jika
+churn turun dari 12% ke 8%, LTV naik ke Rp312.500 dan rasio LTV:CAC menjadi 3,9.
+●
+Tekan CAC lewat jalur organik. Dorong fitur bagikan ke status WhatsApp, ajakan
+antartetangga, dan kerja sama RT/RW agar konversi naik dari 10% ke 15%. CAC turun
+ke Rp53.333 dan rasio LTV:CAC menjadi 3,9. Jika kedua strategi berjalan, rasio
+mencapai 5,9.
+●
+Siapkan bantalan kas. Tambah modal Rp5.000.000 (misalnya dana inkubasi atau
+kompetisi kampus) dan batasi biaya akuisisi hanya naik bila konversi sudah mencapai
+target. Dengan tambahan ini, skenario konservatif tetap memiliki saldo terendah
+Rp2.115.000 (tidak negatif).
+
+--- PAGE 39 bounds=(0.0, 0.0, 612.0, 792.0) ---
+
+
+--- PAGE 40 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Tugas IKK — STP, Go-to-Market, Marketing Metrics & Pitch Deck
+Kelompok: Dekat.in
+Anggota:
+1) Hafidz Rizqullah Prasetya 24/535493/SV/24243
+2) Pralambang Bhayangkara Yhudanto 24/536223/SV/24414
+3) Alfiz Desta Ariant Permana 24/543220/SV/25173
+4) Danny Setiawan 24/541304/SV/24894
+1. STP Analysis (Segmenting, Targeting, Positioning)
+Dekat.in melayani dua sisi pasar: penjual rumahan yang memasang produk dan pembeli
+sekitar yang mencari jualan terdekat. Analisis STP dilakukan untuk kedua sisi tersebut.
+a. Segmenting (membagi pasar)
+Pasar dibagi berdasarkan empat dasar segmentasi: geografis (radius 3–5 KM dari
+lokasi pembeli), demografis (usia dan pekerjaan), perilaku (kebiasaan berjualan dan
+membeli lewat WhatsApp dan media sosial), dan kebutuhan (visibilitas lokal, harga tanpa
+komisi, serta ongkir rendah).
+Segmen Sisi Ciri utama (dasar segmentasi) Kebutuhan
+utama
+Makanan beku
+dan katering
+harian
+Penjua
+l
+Usaha rumahan dengan produk
+harian; berjualan lewat status
+WhatsApp dan media sosial;
+pelanggan tersebar di sekitar rumah
+(geografis, perilaku)
+Dilihat tetangga,
+tanpa komisi,
+ongkir rendah
+Kue basah, kue
+pesanan, dan
+buket
+Penjua
+l
+Produk dipesan dahulu; pembeli
+sering memesan untuk acara;
+mengandalkan rekomendasi
+(perilaku)
+Pesanan baru dari
+sekitar, cara pesan
+yang jelas
+Camilan kering,
+jamu, dan
+kerajinan
+Penjua
+l
+Produk tahan lama; pembeli tersebar
+lebih luas (geografis)
+Tampil di etalase
+tanpa biaya
+Warung dan
+UMKM
+berlokasi tetap
+Penjua
+l
+Memiliki toko dan pelanggan tetap;
+sebagian sudah memakai aplikasi
+pesan-antar
+Tambahan
+pelanggan, bukan
+kebutuhan utama
+
+--- PAGE 41 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Mahasiswa dan
+penghuni kos
+Pembe
+li
+Usia 18–24 tahun, padat di sekitar
+kampus, anggaran terbatas, terbiasa
+memakai WhatsApp (demografis,
+perilaku)
+Makanan terdekat,
+harga terjangkau,
+tanpa ongkir
+Keluarga di
+perumahan
+sekitar
+Pembe
+li
+Rumah tangga yang membeli
+makanan dan kue untuk keluarga;
+percaya pada rekomendasi tetangga
+Produk rumahan
+terpercaya yang
+mudah dicari
+Pekerja kantor
+dan WFH
+Pembe
+li
+Pembeli siang hari, waktu terbatas,
+dan lebih nyaman memakai aplikasi
+pesan-antar
+Pesan cepat,
+pilihan banyak
+Pemesan acara
+(arisan, wisuda)
+Pembe
+li
+Membeli dalam jumlah besar dan
+jarang; perencanaan jauh hari
+Produk khusus
+untuk acara,
+misalnya buket
+dan nasi box
+b. Targeting (memilih segmen)
+Setiap segmen dinilai dengan lima kriteria berbobot, skala 1 (rendah) sampai 5
+(tinggi). K1 Ukuran segmen (25%), K2 Kebutuhan terhadap solusi (30%), K3
+Keterjangkauan saluran awal (20%), K4 Kesesuaian dengan fitur MVP (15%), dan K5
+Potensi nilai ekonomi (10%).
+●
+Rumus: Skor segmen = Σ (bobot kriteria × nilai kriteria).
+●
+Contoh perhitungan (penjual makanan beku dan katering harian): 0,25 × 4 + 0,30
+× 5 + 0,20 × 4 + 0,15 × 5 + 0,10 × 4 = 4,45.
+●
+Aturan keputusan: segmen dengan skor tertinggi pada tiap sisi menjadi target
+utama, segmen dengan skor 3,5 atau lebih menjadi target sekunder, dan sisanya
+ditunda.
+Segmen K1 K2 K3 K4 K5 Skor Keputusan
+Penjual: makanan beku
+dan katering harian
+4 5 4 5 4 4,45 Target utama
+Penjual: kue basah, kue
+pesanan, dan buket
+3 4 4 4 4 3,75 Target sekunder
+Penjual: camilan kering,
+jamu, dan kerajinan
+3 3 3 4 3 3,15 Ditunda
+
+--- PAGE 42 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Penjual:
+warung/UMKM
+berlokasi tetap
+2 2 3 3 4 2,55 Ditunda
+Pembeli: mahasiswa dan
+penghuni kos
+5 5 5 5 3 4,80 Target utama
+Pembeli: keluarga di
+perumahan sekitar
+4 4 3 4 4 3,80 Target sekunder
+Pembeli: pekerja kantor
+dan WFH
+3 3 3 4 4 3,25 Ditunda
+Pembeli: pemesan acara
+(arisan, wisuda)
+2 3 3 4 5 3,10 Ditunda
+Hasil targeting
+●
+Target utama penjual: penjual makanan beku dan katering harian rumahan, karena
+paling membutuhkan jangkauan pembeli terdekat dan produknya cocok dengan
+pilihan ambil sendiri atau antar mandiri.
+●
+Target utama pembeli: mahasiswa dan penghuni kos, karena padat di sekitar
+kampus, sensitif terhadap ongkir, dan terbiasa memesan lewat WhatsApp.
+●
+Wilayah awal: satu klaster di sekitar Caturtunggal dan Condongcatur (Depok,
+Sleman), lalu diperluas ke Mlati dan Ngaglik setelah klaster pertama stabil.
+●
+Pendekatan: pemasaran terkonsentrasi (niche) pada satu klaster agar etalase terasa
+ramai dan pembeli menemukan cukup banyak produk dalam radius 3–5 KM.
+Positioning (posisi di benak pengguna)
+●
+Untuk (for): penjual rumahan dan warga sekitar.
+●
+Yang (who): ingin saling menemukan jualan terdekat tanpa komisi dan tanpa
+ongkir kurir yang mahal.
+●
+Produk kami (our product): Dekat.in, etalase digital hyperlocal berbasis radius
+3–5 KM.
+●
+Yang (that): menampilkan produk tetangga dari jarak terdekat dan mengarahkan
+pembeli langsung ke WhatsApp penjual.
+
+--- PAGE 43 bounds=(0.0, 0.0, 612.0, 792.0) ---
+●
+Karena (because): penjual tidak perlu akun dan tidak dipotong komisi, sedangkan
+pembeli bisa ambil sendiri atau diantar penjual.
+Pernyataan positioning: Dekat.in adalah etalase digital jualan tetangga yang
+membantu penjual rumahan ditemukan pembeli sekitar dan dipesan langsung lewat
+WhatsApp, tanpa komisi dan tanpa ongkir kurir.
+Tagline: “Jualan tetangga, dekat di mata.”
+Pesan pemasaran (marketing message): untuk penjual, “Pasang jualanmu gratis,
+pembeli sekitar sudah menunggu. Tanpa komisi, tanpa akun.” Untuk pembeli, “Cari yang
+dekat dulu. Pesan langsung ke tetangga lewat WhatsApp.”
+Perbandingan posisi dengan alternatif
+Alternatif Komisi bagi
+penjual Jangkauan Ongkir penjual mulai
+Kemudahan
+Dekat.in 0% untuk
+listing dasar
+Radius 3–5 KM,
+urut jarak
+Ambil sendiri
+atau antar
+mandiri
+Satu formulir,
+tanpa akun
+Media sosial
+dan grup
+WhatsApp
+0% Tidak berbasis
+radius, jangkauan
+organik
+tenggelam
+Diatur penjual Mudah, tetapi
+manual
+Aplikasi
+pesan-antar
+Sekitar
+20%–30%
+Luas Kurir instan,
+sering mahal
+untuk
+pembelian kecil
+Perlu
+pendaftaran dan
+verifikasi
+Marketplace
+online
+Biaya layanan
+bervariasi
+Nasional Ekspedisi,
+kurang cocok
+untuk makanan
+Perlu akun toko
+dan
+pengelolaan
+pesanan
+Dekat.in menempati posisi fokus lokal yang tinggi dengan biaya rendah bagi
+penjual. Media sosial murah tetapi tidak berbasis radius, sedangkan aplikasi pesan-antar
+dan marketplace berskala luas tetapi lebih mahal bagi penjual kecil.
+Asumsi
+
+--- PAGE 44 bounds=(0.0, 0.0, 612.0, 792.0) ---
+●
+Nilai pada tabel penilaian segmen adalah penilaian kelompok berdasarkan
+wawancara 10 responden dan pengamatan lapangan, bukan data statistik resmi.
+●
+Perbandingan dengan alternatif bersifat gambaran umum dari hasil wawancara
+(komisi aplikasi pesan-antar sekitar 20%–30%), bukan data resmi masing-masing
+platform.
+2. Go-to-Market (GTM) Strategy
+Lima komponen GTM
+Komponen Rencana Dekat.in
+Target market Penjual makanan beku dan katering rumahan serta mahasiswa dan
+penghuni kos di Caturtunggal dan Condongcatur (Depok, Sleman),
+radius 3–5 KM.
+Value
+proposition
+Penjual tampil di depan tetangga tanpa komisi dan tanpa akun.
+Pembeli menemukan jualan terdekat dan memesan lewat WhatsApp
+tanpa ongkir kurir.
+Marketing
+channel
+Status dan grup WhatsApp (RT/RW, kos, komunitas), Instagram dan
+TikTok, serta poster dan kode QR di kampus, kos, dan warung.
+Sales dan
+acquisition
+Onboarding penjual langsung dengan pendampingan unggah
+produk, featured listing gratis satu minggu untuk 20 penjual
+pertama, tombol bagikan ke status WhatsApp, dan ajakan
+antartetangga.
+Launch
+approach
+Peluncuran bertahap per klaster: pre-launch untuk daftar tunggu dan
+pilot, launch tiga bulan dengan penjual gratis, lalu post-launch
+dengan monetisasi mulai bulan ke-4.
+Saluran distribusi dan pemasaran
+Dekat.in dirilis sebagai web seluler (PWA), sehingga distribusi utama berupa
+tautan langsung. Saluran pemasaran dipakai untuk mengarahkan orang ke tautan tersebut.
+Saluran Jenis Peran Alasan
+Website/PWA
+dekat.in
+Distribusi
+langsung
+Saluran utama untuk
+membuka etalase dan
+formulir
+Tanpa instalasi dan tanpa
+proses review toko aplikasi
+Tombol Pesan
+via WhatsApp
+Distribusi
+langsung
+Mengantar pembeli
+dari etalase ke
+Transaksi tanpa komisi
+
+--- PAGE 45 bounds=(0.0, 0.0, 612.0, 792.0) ---
+pesanan
+Status dan grup
+WhatsApp
+Platform
+pihak ketiga
+Menyebarkan tautan
+etalase dan produk
+Kebiasaan penjual dan
+pembeli, biaya nol
+Instagram dan
+TikTok
+Platform
+pihak ketiga
+Konten produk dan
+testimoni untuk
+mahasiswa
+Menjangkau pembeli muda
+Poster dan kode
+QR (kampus,
+kos, warung)
+Luring Mengarahkan ke
+website
+Menjangkau yang jarang
+memakai media sosial
+Toko aplikasi
+(Google Play
+Store)
+App
+marketplace
+Ditunda Menunggu pengguna rutin
+cukup banyak
+Tahapan kampanye
+Tahap Periode Aktivitas utama Target terukur
+Pre-launc
+h
+4 minggu
+sebelum
+rilis
+Uji stabilitas MVP dan perbaiki bug;
+siapkan poster, konten, dan templat
+pesan; buka daftar tunggu penjual
+lewat grup WhatsApp; rekrut 10
+penjual pilot dan isi katalog awal;
+tetapkan jadwal rilis dan penawaran
+penjual pertama
+50 penjual di daftar
+tunggu; 10 penjual
+pilot; 30 produk
+tayang; 0 bug kritis
+Launch Bulan 1–3 Rilis resmi (hari-H) lewat grup
+WhatsApp dan media sosial;
+onboarding penjual langsung;
+penawaran listing gratis dan featured
+listing gratis satu minggu untuk 20
+penjual pertama; pantau pendaftaran
+dan penggunaan setiap minggu
+80 penjual aktif akhir
+bulan 3; CAC
+maksimal Rp8.000;
+Engagement Rate
+minimal 5%; CTR
+minimal 3%;
+Conversion Rate
+minimal 13%
+Post-laun
+ch
+Bulan 4–6 Analisis reach, konversi, dan retensi;
+survei dan wawancara 10 penjual;
+perbaikan bug; fitur pencarian dan
+status buka/tutup; buka featured
+listing Rp10.000 per minggu;
+program ajak tetangga
+245 penjual aktif akhir
+bulan 6; 20 penjual
+berbayar (8%); retensi
+penjual berbayar
+minimal 88%
+
+--- PAGE 46 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Target peluncuran 6 bulan pertama
+Target mengikuti proyeksi keuangan pada tab sebelumnya. Penjual baru = Penjual
+aktif bulan ini − Penjual aktif bulan lalu. CAC per penjual baru = Biaya akuisisi ÷
+Penjual baru.
+Bula
+n
+Penjual
+aktif
+Penjual
+baru
+Penjual
+berbayar
+Biaya akuisisi
+(Rp) CAC (Rp)
+1 20 20 0 160.000 8.000
+2 45 25 0 200.000 8.000
+3 80 35 0 280.000 8.000
+4 125 45 5 360.000 8.000
+5 180 55 11 440.000 8.000
+6 245 65 20 520.000 8.000
+Total 245 245 20 1.960.000 8.000
+Asumsi
+●
+Rilis publik dimulai setelah empat minggu pra-peluncuran, dan bulan ke-1
+dihitung sejak hari rilis.
+●
+Biaya akuisisi Rp8.000 per penjual baru (cetak materi, kuota, dan transport
+onboarding) sesuai proyeksi keuangan.
+●
+Monetisasi featured listing Rp10.000 per minggu baru dibuka pada bulan ke-4,
+setelah katalog terisi.
+●
+Aplikasi di toko aplikasi (Google Play Store) ditunda sampai pengguna rutin
+cukup banyak, karena MVP berbasis web.
+3. Indikator Keberhasilan (Marketing Metrics)
+KPI dihitung untuk kampanye penjual pada tahap launch (bulan 1–3). Biaya
+pemasaran Rp640.000 berasal dari proyeksi keuangan (Rp160.000 + Rp200.000 +
+Rp280.000) dan menghasilkan 80 penjual baru.
+
+--- PAGE 47 bounds=(0.0, 0.0, 612.0, 792.0) ---
+Metrik Rumus Perhitungan Target
+Reach Jumlah akun unik
+yang melihat konten
+12.000 akun unik
+(WhatsApp, Instagram,
+TikTok, poster)
+Minimal 12.000
+Impression
+s
+Total kemunculan
+konten
+20.000 kemunculan;
+rata-rata 20.000 ÷ 12.000 =
+1,67 kali per akun
+Minimal 20.000
+Engageme
+nt Rate
+(Total interaksi ÷
+Reach) × 100%
+(720 ÷ 12.000) × 100% =
+6%
+Minimal 5%
+CTR (Klik tautan ÷
+Impressions) × 100%
+(600 ÷ 20.000) × 100% =
+3%
+Minimal 3%
+Conversion
+Rate
+(Penjual yang
+mengunggah produk ÷
+Klik tautan) × 100%
+(80 ÷ 600) × 100% = 13,3% Minimal 13%
+CAC Total biaya pemasaran
+÷ Penjual baru
+Rp640.000 ÷ 80 = Rp8.000 Maksimal
+Rp8.000
+Retention
+Rate
+(Penjual berbayar
+yang memperpanjang
+÷ Penjual berbayar
+bulan lalu) × 100%
+(44 ÷ 50) × 100% = 88% Minimal 88%
+Indikator pada setiap tahap perjalanan pengguna
+●
+Awareness: Reach dan Impressions, untuk melihat seberapa luas konten dilihat.
+●
+Interest: Engagement Rate dan CTR, untuk melihat ketertarikan terhadap pesan.
+●
+Acquisition: Conversion Rate, jumlah penjual baru, dan CAC.
+●
+Retention: Retention Rate penjual aktif dan penjual berbayar.
+●
+Growth: jumlah penjual berbayar, jumlah penjual yang mengajak tetangga, dan
+pendapatan.
+Cara mengevaluasi pencapaian
+●
+Rumus: Pencapaian = (Aktual ÷ Target) × 100%. Untuk metrik biaya seperti
+CAC, Pencapaian = (Target ÷ Aktual) × 100%.
+
+--- PAGE 48 bounds=(0.0, 0.0, 612.0, 792.0) ---
+●
+Status: hijau jika pencapaian 100% atau lebih, kuning jika 80%–99%, merah jika
+di bawah 80%.
+●
+Contoh: jika CAC aktual Rp9.600 dengan target Rp8.000, pencapaian = 8.000 ÷
+9.600 × 100% = 83,3% (kuning).
+Waktu penggunaan metrik
+●
+Pre-launch: menetapkan target dan anggaran pemasaran serta memilih metrik.
+●
+Launch: memantau reach, impressions, engagement, CTR, jumlah penjual baru,
+dan biaya akuisisi setiap minggu.
+●
+Post-launch: membandingkan hasil aktual dengan target, mencari strategi yang
+efektif dan kurang efektif, lalu menentukan perbaikan.
+Asumsi
+●
+●
+●
+Target adalah target internal kelompok yang disusun agar realistis untuk tim
+empat orang dengan anggaran kecil, dan akan direvisi setelah data empat minggu
+pertama tersedia.
+Angka reach, interaksi, klik, dan konversi pada tabel adalah target kampanye,
+bukan hasil aktual, karena Dekat.in belum diluncurkan.
+Retention Rate penjual berbayar mengikuti asumsi proyeksi keuangan: churn 12%
+per bulan, sehingga retensi 88%.

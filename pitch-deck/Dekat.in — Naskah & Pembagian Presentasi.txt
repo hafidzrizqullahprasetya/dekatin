@@ -1,0 +1,161 @@
+Dekat.in — Naskah & Pembagian Presentasi
+============================================================
+
+Sumber: Dekat.in — Pitch Deck.pdf (12 slide, mengikuti struktur Modul 13 IKK).
+Target durasi: ±8 menit 20 detik di luar sesi tanya jawab.
+Format: empat pembicara berurutan, masing-masing 3 slide (tiga kali pergantian).
+
+PEMBAGIAN PEMBICARA
+
+Hafidz | Slide 1–3 | ±1 menit 45 detik | Pembuka, masalah, dan solusi
+Pralambang | Slide 4–6 | ±2 menit 05 detik | Produk MVP, pasar, dan model bisnis
+Alfiz | Slide 7–9 | ±2 menit 10 detik | Validasi, GTM & AARRR, dan kompetitor
+Danny | Slide 10–12 | ±2 menit 20 detik | Keuangan, tim, dan The Ask & Roadmap
+
+============================================================
+HAFIDZ RIZQULLAH PRASETYA
+Slide 1–3 • ±1 menit 45 detik • Pembuka, masalah, dan solusi
+
+SLIDE 1 — Jualan tetangga, dekat di mata.
+±30 detik
+
+Selamat pagi, Bapak dan Ibu dosen serta teman-teman. Kami dari Kelompok Dekat.in. Pernah ingin membeli makanan rumahan, tetapi tidak tahu siapa yang berjualan di dekat kita? Untuk menjawab itu, kami merancang Dekat.in: etalase UMKM dalam radius tiga sampai lima kilometer. Pembeli menemukan produk di sekitar, lalu memesan langsung lewat WhatsApp tanpa potongan komisi.
+
+Arahan: Buka dengan kontak mata. Tekankan “tiga sampai lima kilometer” dan “nol persen komisi”.
+
+SLIDE 2 — Jualannya ada. Pembelinya belum tahu.
+±40 detik
+
+Masalahnya sederhana: produknya ada, tetapi belum terlihat oleh pembeli terdekat. Penjual rumahan masih bergantung pada status WhatsApp, repost teman, dan algoritma media sosial. Di sisi lain, jarak yang jauh membuat ongkir mahal. Dalam wawancara kami, ada pembeli dimsum seharga tiga puluh ribu rupiah yang terkena ongkir dua puluh dua ribu rupiah hingga akhirnya batal membeli.
+
+Arahan: Tunjuk panel merah saat menyebut harga 30 rb + ongkir 22 rb.
+
+SLIDE 3 — Yang dekat, mudah ketemu.
+±35 detik
+
+Solusi kami mempertemukan penjual dan pembeli di lingkungan terdekat dalam radius tiga sampai lima kilometer, diurutkan dari jarak terdekat. Setelah memilih produk, pembeli langsung diarahkan ke WhatsApp penjual dengan draf pesan otomatis. Pesanan bisa diambil sendiri atau diantar penjual, dengan kesepakatan langsung tanpa kurir pihak ketiga yang mahal.
+
+Arahan: Arahkan tangan ke diagram radius sambil menekankan urutan dari lokasi terdekat.
+
+TRANSISI KE PEMBICARA BERIKUTNYA
+Bagaimana alur produknya, target pasarnya, serta model bisnisnya? Bagian ini akan dijelaskan oleh Pralambang.
+
+============================================================
+PRALAMBANG BHAYANGKARA YHUDANTO
+Slide 4–6 • ±2 menit 05 detik • Produk MVP, pasar, dan model bisnis
+
+SLIDE 4 — Dari etalase ke percakapan.
+±45 detik
+
+Terima kasih, Hafidz. Ini adalah alur dan prototipe MVP kami berbasis web seluler. Dari sisi pembeli, alurnya ringkas tanpa perlu login: pilih lokasi, jelajahi etalase sekitar, buka detail produk, lalu kirim pesanan ke WhatsApp penjual. Dari sisi penjual, cukup masuk satu klik lewat OTP WhatsApp atau Google tanpa password dan tanpa dasbor rumit, lalu unggah foto, harga, dan lokasi. Semua produk dapat dikelola, ditandai habis, maupun dipromosikan dari menu Produkku.
+
+Arahan: Tunjuk layar 1 dan 2 untuk alur pembeli, lalu layar 3 untuk formulir cepat penjual.
+
+SLIDE 5 — Mulai dari lingkungan kampus.
+±40 detik
+
+Pasar awal kami berfokus pada penjual frozen food dan katering rumahan dengan pembeli utama mahasiswa dan penghuni kos. Peluncuran dimulai di klaster padat Caturtunggal dan Condongcatur sebelum ekspansi ke Mlati dan Ngaglik. Potensi pasar di DIY sekitar tiga ratus empat puluh ribu UMKM, pasar terlayani di Sleman dan Kota Yogyakarta enam puluh delapan ribu usaha, dan target SOM tahun pertama delapan ratus empat puluh lima penjual aktif serta lima belas ribu pembeli.
+
+Arahan: Tekankan strategi “padat dulu, lalu perluas” serta urutan TAM, SAM, dan SOM.
+
+SLIDE 6 — Gratis untuk mulai. Bayar untuk tampil.
+±40 detik
+
+Model pendapatan kami menggunakan skema freemium. Listing dasar tetap gratis untuk menjaga pasokan produk. Pendapatan berasal dari featured listing dengan tarif tetap sepuluh ribu rupiah per minggu, aktif mulai bulan keempat. Dengan rata-rata pemakaian tiga minggu per bulan, ARPU-nya tiga puluh ribu rupiah. Biaya tetap kami sembilan ratus ribu per bulan dan legalitas PT lima juta rupiah di bulan kedua, dengan aktivasi promosi prabayar lewat QRIS atau transfer ke admin.
+
+Arahan: Tekankan tarif tetap Rp10.000/minggu lebih ringan daripada potongan komisi per transaksi.
+
+TRANSISI KE PEMBICARA BERIKUTNYA
+Lalu, apa bukti validasi kami, bagaimana strategi peluncurannya, dan posisi kami dibanding kompetitor? Akan dilanjutkan oleh Alfiz.
+
+============================================================
+ALFIZ DESTA ARIANT PERMANA
+Slide 7–9 • ±2 menit 10 detik • Validasi, GTM & AARRR, dan kompetitor
+
+SLIDE 7 — Yang dibutuhkan: pembeli terdekat.
+±45 detik
+
+Terima kasih, Pralambang. Kami memvalidasi kebutuhan ini melalui wawancara sepuluh calon pengguna. Salah satunya Bu Ningsih, penjual katering rumahan di Mlati, yang bercerita bahwa warga perumahan sebelah saja banyak yang belum tahu usahanya. Penjual butuh visibilitas tanpa komisi, pembeli butuh pilihan dekat dengan ongkir terjangkau, dan keduanya terbiasa memakai WhatsApp. Dari sisi kesiapan produk, PRD MVP, desain sepuluh layar, dan prototipe web interaktif sudah selesai dibangun untuk pilot.
+
+Arahan: Beri jeda singkat setelah kutipan Bu Ningsih, lalu soroti kesiapan prototipe MVP.
+
+SLIDE 8 — Satu klaster. Lalu bertumbuh.
+±50 detik
+
+Strategi Go-To-Market kami berjalan bertahap melalui Web atau PWA tanpa instalasi. Empat minggu pra-rilis difokuskan merekrut sepuluh penjual pilot dengan tiga puluh produk. Bulan pertama hingga ketiga kami mengaktifkan grup kos, RT/RW, dan kode QR dengan promo featured gratis untuk dua puluh penjual awal menuju delapan puluh penjual. Bulan keempat hingga keenam kami membuka fitur berbayar, menambah pencarian serta status toko, dan menjalankan ajak tetangga menuju dua ratus empat puluh lima penjual. KPI kami dipantau dengan kerangka AARRR: Acquisition dengan reach dua belas ribu, CTR tiga persen, dan CAC maksimal delapan ribu rupiah; Activation konversi unggah tiga belas persen; Retention delapan puluh delapan persen; serta Referral melalui ajak tetangga.
+
+Arahan: Ikuti tiga tahap di atas, lalu tunjuk lima kartu metrik AARRR di bagian bawah.
+
+SLIDE 9 — Fokus lokal. Transaksi langsung.
+±35 detik
+
+Dibanding alternatif yang ada, Dekat.in mengisi celah di antara media sosial dan aplikasi pesan-antar. Media sosial memang gratis tetapi tidak berbasis radius, sedangkan aplikasi pesan-antar mengenakan komisi sekitar dua puluh sampai tiga puluh persen. Dekat.in menggabungkan penemuan berbasis radius tiga sampai lima kilometer dengan pemesanan langsung lewat WhatsApp dan nol persen komisi.
+
+Arahan: Soroti baris Dekat.in dan kontras komisi 0% dibanding 20–30%.
+
+TRANSISI KE PEMBICARA BERIKUTNYA
+Selanjutnya, Danny akan memaparkan proyeksi keuangan, tim kami, serta kebutuhan dukungan dan roadmap.
+
+============================================================
+DANNY SETIAWAN
+Slide 10–12 • ±2 menit 20 detik • Keuangan, tim, dan The Ask & Roadmap
+
+SLIDE 10 — Bangun basis penjual. Pertahankan retensi.
+±55 detik
+
+Terima kasih, Alfiz. Dalam proyeksi dua belas bulan pertama, penjual aktif tumbuh dari dua puluh menjadi delapan ratus empat puluh lima penjual dengan sepuluh persen berbayar di bulan kedua belas, menghasilkan pendapatan bulanan dua koma lima lima juta atau sebelas koma tiga satu juta rupiah setahun. BEP operasional tercapai pada bulan kedelapan dengan tiga puluh enam penjual berbayar. Pada tiga bulan awal, burn rate sekitar satu koma satu satu juta per bulan dengan runway sembilan bulan tanpa pendapatan. Karena adanya biaya akuisisi dan legalitas PT, kas terendah di satu koma enam empat juta pada bulan kesebelas sebelum berbalik surplus di bulan kedua belas. Untuk meningkatkan rasio LTV terhadap CAC dari dua koma enam kali ke atas tiga kali, kami menyiapkan paket empat minggu tiga puluh lima ribu rupiah dan rujukan organik.
+
+Arahan: Tunjuk grafik B12 di kiri, lalu kartu BEP (B8), arus kas (B12), dan strategi LTV:CAC >3× di kanan.
+
+SLIDE 11 — Empat orang. Satu misi lokal.
+±40 detik
+
+Tim kami terdiri dari empat mahasiswa Teknologi Rekayasa Perangkat Lunak Sekolah Vokasi UGM dengan pembagian peran yang jelas: Hafidz sebagai Product and Project Lead, Pralambang di UI/UX dan Frontend, Alfiz menangani Growth dan Komunitas, serta saya, Danny, di Finance dan Operasional. Untuk menopang tahun pertama, kami menyiapkan modal awal internal sebesar lima belas juta rupiah dari kontribusi empat founder.
+
+Arahan: Sebutkan nama dan peran masing-masing dengan jelas dan mantap.
+
+SLIDE 12 — Hidupkan jualan di sekitar kita.
+±45 detik
+
+Sebagai penutup, kami mengundang pengurus RT dan RW, pengelola kos, serta komunitas UMKM di Caturtunggal dan Condongcatur untuk bergabung dalam pilot sepuluh penjual dan tiga puluh produk awal. Kami juga membuka dukungan bantalan kas inkubasi atau kompetisi sebesar lima juta rupiah untuk memperkuat ketahanan kas awal. Ke depan, roadmap kami berlanjut ke rilis klaster pertama, penambahan fitur pencarian serta monetisasi di bulan keempat, hingga integrasi QRIS dinamis dan ekspansi ke Mlati serta Ngaglik. Dekat.in: jualan tetangga, dekat di mata. Terima kasih, kami siap menerima masukan dan pertanyaan.
+
+Arahan: Perlambat sedikit saat mengucapkan tagline penutup, beri jeda, lalu buka sesi tanya jawab.
+
+PEGANGAN BERSAMA
+• Sepakati satu orang sebagai operator slide (keyboard → / Spasi).
+• Pembagian tanya jawab: Hafidz (masalah, riset & produk), Pralambang (alur MVP, pasar & model bisnis), Alfiz (validasi, GTM/AARRR & kompetitor), Danny (keuangan, unit economics & operasional).
+
+============================================================
+BANK TANYA JAWAB (Q&A) — 12 SLIDE
+
+1. Kenapa penjual memakai login OTP WhatsApp / Google 1 klik, bukan benar-benar tanpa akun?
+Penjawab: Hafidz / Pralambang (Slide 4)
+Jawaban: Pembeli tetap 100% tanpa login agar bebas melihat etalase. Untuk penjual, pendekatan tanpa akun murni menyulitkan orang awam dan maintenance karena rawan lupa tautan, memicu produk duplikat/habis yang menumpuk, dan menyulitkan spam control. Dengan masuk 1 klik via OTP WhatsApp atau Google (tanpa password dan tanpa form panjang), nomor WA langsung terverifikasi aktif dan seluruh dagangan aman dikelola di menu Produkku, ditambah tombol Laporkan produk untuk moderasi pasca-tayang.
+
+2. Jika transaksi pindah ke WhatsApp, bagaimana mengukur transaksi nyata terjadi?
+Penjawab: Hafidz / Alfiz (Slide 4 & 8)
+Jawaban: Sistem memang tidak memproses pembayaran agar 0% komisi terjaga. Efektivitas produk diukur lewat Click-Through Rate tombol WhatsApp (target minimal 10%–15% kunjungan detail berlanjut klik WA), kerapatan katalog (15–20 produk per radius 3 km), kunjungan berulang pembeli, dan survei berkala ke penjual pilot.
+
+3. Kenapa mengalokasikan legalitas PT Rp5 juta di bulan ke-2 padahal modal Rp15 juta dan kas terendah tersisa Rp1,64 juta?
+Penjawab: Danny (Slide 6, 10 & 12)
+Jawaban: Biaya PT Rp5 juta di bulan ke-2 dimasukkan sebagai anggaran konservatif agar badan usaha dan QRIS resmi siap sebelum monetisasi di bulan ke-4. Karena bantalannya tipis (kas terendah Rp1,64 juta di bulan ke-11), pada Slide 12 kami menyiapkan opsi bantalan kas Rp5 juta dari inkubasi/kompetisi—atau secara fleksibel memakai PT Perorangan/menunda biaya legal besar hingga konversi pilot tervalidasi.
+
+4. Rasio LTV:CAC masih 2,6× (di bawah acuan 3×) dan founder tanpa gaji 12 bulan. Apakah model ini berkelanjutan?
+Penjawab: Danny (Slide 10)
+Jawaban: Payback CAC sebenarnya cepat, yaitu 3,2 bulan dibanding masa berlangganan 8,33 bulan; rasio 2,6× terjadi karena ARPU masih rendah (Rp30 ribu). Untuk menembus >3×, kami menyiapkan paket prabayar 4 minggu Rp35.000 agar churn turun dari 12% ke 8% (LTV:CAC menjadi 3,9×) dan rujukan organik untuk menaikkan konversi ke 15% (kombinasi keduanya mencapai 5,9×).
+
+5. Kenapa tarif featured listing Rp10.000/minggu, dan apakah aktivasi manual lewat WA admin skalabel?
+Penjawab: Pralambang / Danny (Slide 6 & 12)
+Jawaban: Tarif Rp10.000/minggu setara komisi dua porsi nasi box Rp25.000 di aplikasi pesan-antar (20% = Rp5.000/order), namun di Dekat.in nilainya tetap walau pesanan penjual ramai dan hanya dibeli saat dibutuhkan. Aktivasi manual via transfer/QRIS statis dipilih pada fase awal agar hemat biaya integrasi, lalu otomatis beralih ke QRIS dinamis pada Fase 4 saat volume berbayar membesar.
+
+6. Bagaimana mengatasi cold start (pembeli datang tapi etalase masih sepi)?
+Penjawab: Alfiz (Slide 5 & 8)
+Jawaban: Kami fokus pada satu klaster padat terlebih dahulu (Caturtunggal & Condongcatur), bukan seluruh kota sekaligus. Selama 4 minggu pra-rilis, tim mendampingi langsung pengisian minimal 10 penjual pilot dan 30 produk awal (15–20 produk per radius 3 km) sebelum tautan disebarkan ke grup kos dan warga.
+
+7. Apa bedanya Dekat.in dengan grup WhatsApp warga, Instagram, atau aplikasi pesan-antar?
+Penjawab: Alfiz (Slide 9)
+Jawaban: Di grup WA dan media sosial, promosi cepat tenggelam tertimpa obrolan dan tidak terurut berdasarkan jarak. Di aplikasi pesan-antar, penjual kecil terbebani komisi 20%–30% dan ongkir kurir. Dekat.in menjadi etalase permanen berbasis radius 3–5 km (dapat dipilih 3 km atau 5 km) yang langsung menghubungkan ke WhatsApp dengan 0% komisi.
+
+8. Dari mana angka TAM 340 rb / SAM 68 rb, dan mengapa belum ada uji coba prototipe ke pengguna?
+Penjawab: Hafidz / Pralambang (Slide 5 & 7)
+Jawaban: Angka 340 ribu UMKM di DIY dan 68 ribu usaha kuliner/rumahan di Sleman–Kota Yogyakarta adalah estimasi awal dari rangkuman data BPS/Dinas Koperasi dalam dokumen perancangan kami, sedangkan target operasional kami turunkan bertahap mulai 10 penjual pilot hingga 845 penjual aktif pada tahun pertama. Desain UI 10 layar dan prototipe interaktif sudah selesai dibangun untuk langsung diuji pada fase pra-rilis klaster pertama.
